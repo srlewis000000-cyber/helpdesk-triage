@@ -82,10 +82,10 @@ From `python -m triage train` on the 1,000-ticket dataset (also saved to `report
 
 How to read this:
 
-- **98.5% is too good to be true, and I know why.** The generator builds tickets
+- **98.5% is too good to be true, and here is why.** The generator builds tickets
   from a fixed set of problem templates, so near-copies of the same sentence end
   up in both train and test. The model is partly memorizing.
-- **72% is the more honest number.** For that score I hold out whole templates
+- **72% is the more honest number.** That score holds out whole templates
   (`StratifiedGroupKFold`), so the test tickets describe problems in words the
   model never saw during training. That is closer to what new, real tickets would look like.
 - **All 3 errors on the random split were label noise.** The generator mislabels
@@ -107,7 +107,7 @@ ticket text
 
 **Dataset (`triage/generate.py`).** 1,000 fake tickets built from phrase banks with a
 seeded `random.Random`, so the same seed always gives the same CSV. Tickets come in
-three styles: short ("vpn down"), medium, and long (greeting, context, what I tried,
+three styles: short ("vpn down"), medium, and long (greeting, context, what the user tried,
 sign-off). About a third get random typos, 40% are all lowercase, and some phrases get
 synonyms (laptop/PC/notebook, can't/cannot/unable to). Password tickets are the most
 common and security incidents are the rarest, like a real queue.
@@ -126,15 +126,15 @@ Security incidents are never below P2, and ransomware is always P1.
 
 **Category model (`triage/model.py`).** TF-IDF on single words feeds a multinomial
 logistic regression with `class_weight="balanced"` so the small security class isn't
-drowned out. I picked logistic regression over LinearSVC because it gives
-probabilities, which I use as the confidence score. Each word has one weight per
+drowned out. Logistic regression was chosen over LinearSVC because it gives
+probabilities, which serve as the confidence score. Each word has one weight per
 class, so "top words" is just `tfidf value * class weight` for the words in the
 ticket, sorted. Below 0.5 confidence the ticket is flagged for review.
 
 **Priority rules (`triage/priority.py`).** Regex patterns look for impact words
 ("entire office", "everyone", "3 of us", "whole team") and urgency words ("can't work",
 "is down", "deadline", "not urgent", "no rush"), then the matrix above picks the
-priority. I used rules instead of a second model because priority is the part that
+priority. Rules are used instead of a second model because priority is the part that
 pages someone at 2am. Rules are easy to read, test and argue about, and every
 priority comes with the phrase that caused it.
 
@@ -192,7 +192,7 @@ pytest -v
   stays below the random-split score (if that ever flips, something is leaking),
   obvious tickets land in the right place, gibberish is flagged, and save/load round-trips.
 - **Priority:** every cell of the matrix that matters, the security floor, ransomware,
-  and "not urgent" not being read as "urgent" (a bug I actually had).
+  and "not urgent" not being read as "urgent" (an easy regex bug to miss).
 - **Web:** the page returns 200, the form shows the routing, empty input is a 400,
   HTML is escaped, and the JSON API works and rejects bad input.
 
@@ -207,29 +207,29 @@ GitHub Actions (`.github/workflows/ci.yml`) runs the tests and a CLI smoke test 
   optimistic for that reason. The rules know the kinds of phrases the generator uses,
   even though they don't copy them.
 - **The model picks up template quirks.** "keeps" pushes toward VPN and "floor" toward
-  printer only because of how my templates are worded. You can see this in the top words,
-  which is one reason I wanted them shown.
+  printer only because of how the templates are worded. You can see this in the top words,
+  which is one reason they are shown.
 - **Confidence is not calibrated.** It is the raw logistic regression probability. Long
   tickets with lots of filler words get lower confidence even when the answer is obvious.
 - **Single label only.** "I can't print over the VPN" is really two categories.
 - **Loading the model uses pickle** (through joblib). Only load model files you created yourself.
 
-## What I learned
+## Key takeaways
 
-- A high accuracy number can be a warning sign. My first random split gave 99%, and it took a
-  grouped split to see that the model was partly memorizing templates.
+- A high accuracy number can be a warning sign. A plain random split scores about 99%, and only a
+  grouped split shows that the model is partly memorizing templates.
 - How to build a held-out set that actually tests generalization (`StratifiedGroupKFold`).
 - Why baselines matter. 22% is what you get by always guessing "password", so 72% on unseen
   phrasings is real signal, not luck.
 - How logistic regression explains itself: per-class word weights times TF-IDF values.
 - Small regex details matter. `\burgent\b` also matches "not urgent", so "not urgent" tickets
-  were being bumped up. I fixed it with a lookbehind and added a test so it stays fixed.
+  would be bumped up. A lookbehind fixes it, and a test keeps it fixed.
 - Keeping ML for the fuzzy part (category) and rules for the high-stakes part (priority).
 - Writing a Flask app that can be tested without a running server (app factory + test client).
 
 ## Roadmap
 
-- Evaluate on a small set of hand-written or anonymized real tickets, not from my generator.
+- Evaluate on a small set of hand-written or anonymized real tickets, not from the generator.
 - Try character n-grams for typos. In a quick test they scored better on unseen phrasings
   but made the "top words" explanation hard to read.
 - Calibrate confidence (`CalibratedClassifierCV`) and tune the review threshold.
