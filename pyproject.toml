@@ -1,0 +1,9 @@
+[project]
+name = "helpdesk-triage"
+version = "0.1.0"
+description = "Route IT help-desk tickets to a category, queue and priority (scikit-learn + Flask)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

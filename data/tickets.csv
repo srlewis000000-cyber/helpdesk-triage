@@ -1,0 +1,1001 @@
+ticket_id,text,category,priority,template
+TCK-10001,mailbox full,email,P3,email:short2
+TCK-10002,mfa not working urgent,account_access,P3,account_access:short4
+TCK-10003,"Hello, I'm in the Building B office. The wifi in conference room B keeps dropping. I tried logging out and back in. A few people on my team have the same problem. It's slowing me down. thx Sam - Marketing",network_vpn,P3,network_vpn:2
+TCK-10004,All my files have a weird extension and there's a ransom note. Nothing works.,security_incident,P1,security_incident:8
+TCK-10005,password expired,account_access,P3,account_access:short2
+TCK-10006,cant print,printer,P3,printer:short2
+TCK-10007,Can you add me to the mareting group so I can see their folders. No rush.,account_access,P4,account_access:10
+TCK-10008,attachments over 10mb wont send. we are losing sales.,email,P3,email:10
+TCK-10009,need visio,software_install,P3,software_install:short0
+TCK-10010,software center shows the install as failed. a few people on my team have the same problem. please fix asap.,software_install,P2,software_install:8
+TCK-10011,self service password reset says my security answers are wrong. it's jut me as far as i know.,account_access,P3,account_access:11
+TCK-10012,the mfp on the 2nd floor is jammed.,printer,P3,printer:0
+TCK-10013,i'm locked out of my email account after the password change. urgent.,account_access,P3,account_access:9
+TCK-10014,Prints cmoe out with steaks and faded lines. I can work around it for now.,printer,P3,printer:3
+TCK-10015,"hey team, it was fine yesterday. the keyboard is missing keys and some don't type. i cleared my cache and it didn't help. thanks! dana",hardware,P3,hardware:3
+TCK-10016,we have a new hire starting monday who needs an account set up.,account_access,P4,account_access:6
+TCK-10017,teams install failed!!,software_install,P3,software_install:short3
+TCK-10018,My mailbox is full and I am unable to send. Nothing works.,email,P3,email:2
+TCK-10019,Emails to billing@example.com are bouncing back. No rush.,email,P4,email:3
+TCK-10020,virus popup,security_incident,P2,security_incident:short2
+TCK-10021,I can't connect to the vpn from home. It's pretty annoying.,network_vpn,P3,network_vpn:1
+TCK-10022,the label printer in shipping prints blank labels. it's company wide. it's slowing me down.,printer,P2,printer:9
+TCK-10023,"i accidentally deleted a folder in outlook, can it be restored.",email,P4,email:9
+TCK-10024,Helpdesk - This started after the update last night. Outlook keeps on asking for my password. I cleared my cache and it didn't help. I can work around it for now. Thanks in advance. Dana,email,P3,email:0
+TCK-10025,"Hello, I'm on my work laptop. My VPN keeps on disconnecting every few minutes. I rebooted twice. Nobody in the building can use it. We have a client demo in an hour. Thank you Taylor",network_vpn,P1,network_vpn:0
+TCK-10026,laptop wont turn on,hardware,P3,hardware:short0
+TCK-10027,remote desktop to my offie pc times out over the vpn. the entire office is affected.,network_vpn,P2,network_vpn:10
+TCK-10028,dock not working,hardware,P3,hardware:short4
+TCK-10029,"hi it, i'm on my work laptop. a screen says our files are encrypted and we need to pay bitcoin. please fix asap. appreciate it. sam - marketing",security_incident,P1,security_incident:9
+TCK-10030,We have a new hier starting Monday who needs an account set up.,account_access,P3,account_access:6
+TCK-10031,Helpddesk - I'm on my work laptop. The printter says offline even though it's on. I already restarted. The whole accounting team is seeing this. Please fix asap. Thank you J.,printer,P2,printer:2
+TCK-10032,Helpdesk - Not sure if this is the right place to ask. I'm not receiving any emails since this morning. I unplugged everything and plugged it back in. Appreciate it. Taylor,email,P3,email:1
+TCK-10033,Execl keeps crashing when I open large files. Our department can't use it either. URGENT.,software_install,P2,software_install:3
+TCK-10034,Emails to billing@example.com are bouncing back. Several people in sales noticed it too.,email,P3,email:3
+TCK-10035,"Good morning, I'm working from home today. The keyboard is missing keys and some don't type. I cleared my cache and it didn't help. We are losing sales. Thank you Chris R.",hardware,P3,hardware:3
+TCK-10036,I'm not receiving any emails since this morning. I can't work at all.,email,P3,email:1
+TCK-10037,i need visio installed on my laptop. the new interns need the same thing. no rush.,software_install,P3,software_install:0
+TCK-10038,install python pls,software_install,P3,software_install:short1
+TCK-10039,I'm locked out of my email account after the password change.,account_access,P3,account_access:9
+TCK-10040,mailbox full,email,P3,email:short2
+TCK-10041,GlobalProtect is stuck on connecting. My coworkers seem fine.,network_vpn,P3,network_vpn:5
+TCK-10042,helpdesk - not sure if this is the right place to ask. can i get vpn access set up for working from home. thanks! alex (ap),network_vpn,P4,network_vpn:8
+TCK-10043,no internet urgent,network_vpn,P3,network_vpn:short2
+TCK-10044,Double sided printing stopped working. All users on the 3rd floor are down. URGENT.,printer,P1,printer:8
+TCK-10045,account locked again,account_access,P3,account_access:short5
+TCK-10046,someone called pretending to be it and asked for my mfa code. it's pretty annoying.,security_incident,P2,security_incident:5
+TCK-10047,can i get a seond sccreen for my desk. a few people on my team need this too. not urgent.,hardware,P4,hardware:9
+TCK-10048,need visio,software_install,P3,software_install:short0
+TCK-10049,my mailbox is full and i cannot send. my coworkers seem fine.,email,P3,email:2
+TCK-10050,"Hi, I'm on my work laptop. The accounting app will not opeen after the update. I rebooted twice. It's jst me as far as I know. I can work around it for now. Thanks in advance. Marcus",software_install,P3,software_install:6
+TCK-10051,"Hi, I'm on my work laptop. My print jobs are stuck in the queue. I unplugged everything and plugged it back in. It happens a couple times a day. thx Taylor",printer,P3,printer:1
+TCK-10052,Could I get access to the shared finance drive.,account_access,P4,account_access:5
+TCK-10053,vpn wont connect,network_vpn,P3,network_vpn:short1
+TCK-10054,i'm not receiving any emails since this morning. i can work around it for now.,email,P3,email:1
+TCK-10055,I need Visio installed on my PC.,software_install,P4,software_install:0
+TCK-10056,self service password reset says my security answers are wrong. urgent.,account_access,P4,account_access:11
+TCK-10057,helpdesk - i'm in the building b office. antivirus quarantined something called trojan on my machine. it's company wide. please fix asap. appreciate it. chris r.,security_incident,P1,security_incident:7
+TCK-10058,"I accidentally deleted a foldder in Outlook, can it be restored. It happens a couple times a day.",email,P3,email:9
+TCK-10059,The docking station quit charging my notebook. A few people on my team have the same problem. Just a question really.,hardware,P4,hardware:5
+TCK-10060,"Hi, This started after the update last night. The badge release printer won't read my card. I cleared my cache and it didn't help. The entire office is affected. I have a deadline at 3pm. Thanks! Priya",printer,P1,printer:7
+TCK-10061,I got an email saying my password expires today with a link to keep it. It's pretty annoying.,security_incident,P2,security_incident:11
+TCK-10062,i can't print to the office mfp when i'm on the vpn at home. nobody in the building can use it.,network_vpn,P2,network_vpn:11
+TCK-10063,i'd like visio installed on my machine. sometime this week is fine.,software_install,P4,software_install:0
+TCK-10064,Websites wont load but I'm connected to the network. All users on the 3rd floor are down. Please fix asap.,network_vpn,P1,network_vpn:7
+TCK-10065,mailbox full,email,P3,email:short2
+TCK-10066,printer out of toner,printer,P3,printer:short3
+TCK-10067,"I accidentally deleted a folder in Outlook, can it be restored. The new interns need the same thing.",email,P4,email:9
+TCK-10068,monitor not working,hardware,P3,hardware:short1
+TCK-10069,"Hi IT, Not sure if this is the right place to ask. Attachments over 10MB will not send. I already restarted. It happens a couple times a day. Thank you J.",email,P3,email:10
+TCK-10070,Can you add the new color copier to my notebook. Our whole team will need it. It's pretty annoying.,printer,P3,printer:6
+TCK-10071,vpn disconnecting,network_vpn,P3,network_vpn:short4
+TCK-10072,The screen on my notebook is flickering. It's just me as far as I know.,hardware,P4,hardware:1
+TCK-10073,My account is locked out after too many attempts. 3 of us in HR are affected. It's pretty annoying.,account_access,P3,account_access:1
+TCK-10074,Helpdesk - Not sure if this is the right place to ask. Websites won't load but I'm connectde to the network. I already restarted. URGENT. Thank you J.,network_vpn,P3,network_vpn:7
+TCK-10075,i cannot log in to my email app since my password reset this morning. it's pretty annoying.,account_access,P3,account_access:12
+TCK-10076,"Hi IT, I'm working from home today. Can you add me to the marketing group so I can see their folders. Appreciate it. Taylor",account_access,P4,account_access:10
+TCK-10077,My account is locked out after too many attempts.,account_access,P3,account_access:1
+TCK-10078,"hi, i'm on my work laptop. can you install python and vs code for me. a few people on my team need this too. whenever you get a chance. appreciate it. sam - marketing",software_install,P4,software_install:1
+TCK-10079,The wifi in conference room B is constantly dropping. A few people on my team have the same problem. It's pretty annoying.,network_vpn,P3,network_vpn:2
+TCK-10080,no internet,network_vpn,P3,network_vpn:short2
+TCK-10081,I can't connect to the vpn from home. Nothing works.,network_vpn,P3,network_vpn:1
+TCK-10082,"i accidentally delleted a folder in outlook, can it be restored. our wholle team will need it.",email,P3,email:9
+TCK-10083,The guest wifi password does not work for our visitor. Just a question really.,network_vpn,P4,network_vpn:9
+TCK-10084,I got a new phone and need to move my authenticator app. Whenever you get a chance.,account_access,P4,account_access:4
+TCK-10085,helpdesk - it was fine yesterday. my notebook battery dies in under an hour. i unplugged everything and plugged it back in. nothing works. thanks! taylor,hardware,P2,hardware:4
+TCK-10086,Requesting a distribution list created for the events team. Sometime this week is fine.,email,P4,email:11
+TCK-10087,We have a new hiire starting Monday who needs an account set up. Not urgent.,account_access,P4,account_access:6
+TCK-10088,mfa not working asap,account_access,P3,account_access:short4
+TCK-10089,helpdesk - this started after the update last night. my headset mic is not picking up audio on calls. i cleared my cache and it didn't help. it's pretty annoying. thanks in advance. dana,hardware,P3,hardware:10
+TCK-10090,Remote desktop to my office PC times out over the VPN. Several people in sales noticed it too. Sometime this week is fine.,network_vpn,P4,network_vpn:10
+TCK-10091,the docking station quit charging my laptop. i can work around it for now.,hardware,P3,hardware:5
+TCK-10092,i need access to the shared finance drive. sometime this week is fine.,account_access,P4,account_access:5
+TCK-10093,Helpdesk - I'm working from home today. I cant print to the office copier when I'm on the VPN at home. I unplugged everything and plugged it back in. A few people on my team have the same problem. We are losing sales. Thanks in advance. Sam - Marketing,network_vpn,P2,network_vpn:11
+TCK-10094,Self service password reset says my security answers are wrong. I haven't heard of anyone else having it.,account_access,P3,account_access:11
+TCK-10095,"hi, i'm working from home today. outlook keeps asking for my password. i already restarted. it's just me as far as i know. sometime this week is fine. thank you taylor",email,P4,email:0
+TCK-10096,The printer says offline even though it's on. A few people on my team have the same problem. I can work around it for now.,printer,P3,printer:2
+TCK-10097,I got a new phone and need to move my authenticator app.,account_access,P4,account_access:4
+TCK-10098,I'm locked out of my email account after the password change. My coworkers seem fine. It's slowing me down.,account_access,P3,account_access:9
+TCK-10099,vpn down,network_vpn,P3,network_vpn:short0
+TCK-10100,vpn disconnecting,network_vpn,P3,network_vpn:short4
+TCK-10101,install python pls!!,software_install,P3,software_install:short1
+TCK-10102,"Hello, This started after the update last night. Zoom says the version is too old and will not let me join. I tried logging out and back in. My coworkers seem fine. It happens a couple times a day. Appreciate it. Taylor",software_install,P3,software_install:7
+TCK-10103,Could I get the VPN client installed on my new laptop. A few people on my team need this too. Sometime this week is fine.,software_install,P4,software_install:12
+TCK-10104,"I accidentally deleted a folder in my email app, can it be restored. No rush.",email,P4,email:9
+TCK-10105,network slow asap,network_vpn,P3,network_vpn:short5
+TCK-10106,"Hello, I'm working from home today. Adobe Reader asks for an admin password to update. I rebooted twice. A few people on my team have the same problem. Just a question really. Thanks! Sam - Marketing",software_install,P4,software_install:4
+TCK-10107,network slow,network_vpn,P3,network_vpn:short5
+TCK-10108,need password reset,account_access,P3,account_access:short6
+TCK-10109,Helpdesk - It was fine yesterday. My account is locked out after too many attempts. I unplugged everything and plugged it back in. Sometime this week is fine. Thanks! Priya,account_access,P4,account_access:1
+TCK-10110,"hello, it was fine yesterday. can i get vpn access set up for working from home. thanks! priya",network_vpn,P4,network_vpn:8
+TCK-10111,I think I left my work laptop on the train. We have a client demo in an hour.,security_incident,P2,security_incident:10
+TCK-10112,i'm locked out of my email account afteer the password change. it's just me as far as i know. sometime this week is fine.,account_access,P4,account_access:9
+TCK-10113,excel keeps crashing when i open large files. nothing works.,software_install,P3,software_install:3
+TCK-10114,"I cant reach the shared drive, it says network path not found. We have a client demo in an hour.",network_vpn,P3,network_vpn:4
+TCK-10115,"hi it, i'm working from home today. the sso page just lops back to the sign in screen. i cleared my cache and it didn't help. thhank you sam - marketing",account_access,P3,account_access:7
+TCK-10116,Can I get Tableau installed for a project.,software_install,P4,software_install:9
+TCK-10117,dok not working,hardware,P3,hardware:short4
+TCK-10118,"I found a USB stick in the parking lot, should I plug it in.",security_incident,P2,security_incident:6
+TCK-10119,The ethernet port at my desk doesn't work. It happens a coupel times a day.,network_vpn,P3,network_vpn:6
+TCK-10120,prnt queue stuck,printer,P3,printer:short4
+TCK-10121,The printer on the 2nd floor is jammed. Our department can't use it either. It's pretty annoying.,printer,P3,printer:0
+TCK-10122,"Hi, It was fine yesterday. Attachments over 10MB will not send. I tried logging out and back in. It's pretty annoying. thx J.",email,P3,email:10
+TCK-10123,my account sent emails to all my contacts that i didn't write. we are losing sales.,security_incident,P2,security_incident:4
+TCK-10124,Helpdesk - I'm working from home today. The wifi in conference room B keeps on dropping. I tried logging out and back in. URGENT. Thank you Alex (AP),network_vpn,P3,network_vpn:2
+TCK-10125,outlook password prompt,email,P3,email:short4
+TCK-10126,suspicious login alert,security_incident,P2,security_incident:short3
+TCK-10127,Windows says my password is incorrect but I know it's right. A few people on my team have the same problem.,account_access,P3,account_access:8
+TCK-10128,remote desktop to my office pc times out over the vpn. i can work around it for now.,network_vpn,P3,network_vpn:10
+TCK-10129,broken keyboard,hardware,P3,hardware:short2
+TCK-10130,"hi it, i'm in the building b office. double sided printing stopped working. i cleared my cache and it didn't help. it's pretty annoying. appreciate it. j.",printer,P3,printer:8
+TCK-10131,my calendar invites aren't showing up for other people. a few people on my team have the same problem. i have a deadline at 3pm.,email,P2,email:5
+TCK-10132,Email on my phone stopped syncing. Nobody in the building can use it.,email,P2,email:8
+TCK-10133,"Hi, I'm in the Building B office. I can't connect to the remote access from home. I unpluugged everything and plugged it back in. Thanks in advance. Chris R.",network_vpn,P3,network_vpn:1
+TCK-10134,"hey team, it was fine yesterday. my account is locked out after too many attempts. i rebooted twice. nobody in the building can use it. appreciate it. sam - marketing",account_access,P2,account_access:1
+TCK-10135,remote desktop to my office pc times out over the vpn. the entire office is affected. we have a client demo in an hour.,network_vpn,P1,network_vpn:10
+TCK-10136,"Good morning, Not sure if this is the right place to ask. I cannot scan to email from the copier. I rebooted twice. I can work around it for now. Thanks! Dana",printer,P3,printer:4
+TCK-10137,pw reset pls,account_access,P3,account_access:short0
+TCK-10138,Windows says my password is incorrect but I know it's right. I haven't heard of anyone else having it.,account_access,P4,account_access:8
+TCK-10139,my mailbox is full and i cant send.,email,P3,email:2
+TCK-10140,helpdesk - i'm in the building b office. websites won't load but i'm connected to the network. i already restarted. we are losing sales. thanks in advance. priya,network_vpn,P3,network_vpn:7
+TCK-10141,Software center shows the install as failed. 3 of us in HR are affected. We are losing sales.,software_install,P2,software_install:8
+TCK-10142,The laptop fan is super loud and it gets super hot. It's just me as far as I know. This is blocking payroll today.,hardware,P3,hardware:8
+TCK-10143,The keyboard is missing keys and some don't type. It's pretty annoying.,hardware,P3,hardware:3
+TCK-10144,vpn wont connect,network_vpn,P3,network_vpn:short1
+TCK-10145,Internet is really slow today. My coworkers seem fine.,network_vpn,P3,network_vpn:3
+TCK-10146,The SSO page just loops back to the sign in screen.,account_access,P4,account_access:7
+TCK-10147,locked out,account_access,P3,account_access:short1
+TCK-10148,"i accidentally deleted a folder in the mail app, can it be restored. the new interns need the same thing. no rush.",hardware,P4,email:9
+TCK-10149,"Hello, I'm in the Building B office. The screen on my laptop is flickering. I tried logging out and back in. Everyone at the Riverside branch has this. It happens a couple times a day. Thanks! Sam - Marketing",hardware,P2,hardware:1
+TCK-10150,"Hi IT, I'm working from home today. I cant connect to the VPN from home. I already restarted. A few people on my team have the same problem. Thanks! Chris R.",network_vpn,P4,network_vpn:1
+TCK-10151,"Hello, I'm in the Building B office. I got a weird email asking me to verify my account, it looks like phishing. Thaanks in advance. Chris R.",security_incident,P2,security_incident:0
+TCK-10152,"Good morning, I'm on my work laptop. I can't scan to email from the copier. I tried logging out and bak in. We have a client demo in an hour. Thanks! Sam - Marketing",printer,P3,printer:4
+TCK-10153,"God morning, I'm on my work laptop. I need a distribution list created for the events team. Just a quesstion really. thx Sam - Marketing",email,P4,email:11
+TCK-10154,i can't connect to the vpn frm home. our department can't use it either. it's pretty annoying.,network_vpn,P3,network_vpn:1
+TCK-10155,emails to billing@example.com are bouncing back. my coworkers seem fine. nothing works.,email,P3,email:3
+TCK-10156,"Hey team, Not sure if this is the right place to ask. Chrome extensions are blocked and I need one for work. A few people on my team need this too. Whenever you get a chance. Appreciate it. Sam - Marketing",software_install,P4,software_install:10
+TCK-10157,"Hello, I'm on my work laptop. My machine screen went black after installing updates. I rebooted twice. Our department can't use it either. Thanks! Chris R.",hardware,P3,hardware:12
+TCK-10158,Double sided printing stopped working. No rush.,printer,P4,printer:8
+TCK-10159,"i found a usb stick in the parking lot, should i plug it in. it's just me as far as i know. i can work around it for now.",security_incident,P2,security_incident:6
+TCK-10160,The machine fan is super loud and it gets super hot. I haven't heard of annyone else having it. Not urgent.,hardware,P4,hardware:8
+TCK-10161,clicked a bad link,security_incident,P2,security_incident:short1
+TCK-10162,email bouncing,email,P3,email:short3
+TCK-10163,password expired,account_access,P3,account_access:short2
+TCK-10164,the sso page just loops back to the sign in screen.,account_access,P3,account_access:7
+TCK-10165,The printer driver will not install on my PC. We have a client demo in an hour.,printer,P3,printer:10
+TCK-10166,"Hello, I'm in the Building B office. The MFP says offline even though it's on. I unplugged everything and plugged it back in. My coworkers seem fine. Appreeciate it. Priya",printer,P3,printer:2
+TCK-10167,Can I get Tableau installed for a project.,software_install,P4,software_install:9
+TCK-10168,"hello, this started after the update last night. i'm not receiving any emails since this morning. i already restarted. our department can't use it either. it's slowing me down. appreciate it. marcus",email,P3,email:1
+TCK-10169,Remote desktop to my office PC times out over the VPN.,network_vpn,P3,network_vpn:10
+TCK-10170,A screen says our filles are encrypted and we need to pay bitcoin. This is blocking payroll today.,security_incident,P1,security_incident:9
+TCK-10171,"i accidentally deleted a folder in outlook, can it be restored.",email,P4,email:9
+TCK-10172,Antivirus quarantined something called trojan on my computer. I have a deadline at 3pm.,security_incident,P2,security_incident:7
+TCK-10173,"Hello, It was fine yesterday. Can you add the new color coier to my machine. Just a question really. thx Dana",printer,P4,printer:6
+TCK-10174,"hi it, this started after the update last night. i can't reach the shared drive, it says network path not found. i already restarted. i can work around it for now. appreciate it. marcus",network_vpn,P3,network_vpn:4
+TCK-10175,my vpn keeps on disconnecting every few minutes. it's slowing me down.,network_vpn,P3,network_vpn:0
+TCK-10176,helpdesk - i'm in the building b office. i am unable to sign in to the mail app since my password reset this morning. i rebooted twice. nobody in the building can use it. thanks in advance. chris r.,account_access,P2,account_access:12
+TCK-10177,The mail app search does not find anything older than a week. Please fix asap.,email,P3,email:6
+TCK-10178,can i get vpn access set up for working from home.,network_vpn,P4,network_vpn:8
+TCK-10179,not getting emails,email,P3,email:short0
+TCK-10180,Websites will not load but I'm connected to the network. The entire office is affected. It's slowing me down.,network_vpn,P2,network_vpn:7
+TCK-10181,"hi, not sure if this is the right place to ask. i spilled coffee on my keyboard. i unplugged everything and plugged it back in. the whole accounting team is seeing this. please fix asap. thanks! alex (ap)",hardware,P2,hardware:6
+TCK-10182,locked out,account_access,P3,account_access:short1
+TCK-10183,need password reset,account_access,P3,account_access:short6
+TCK-10184,Adobe Reader asks for an admin password to update. A few people on my team have the smae problem. It's prety annoying.,software_install,P3,software_install:4
+TCK-10185,"hey team, i'm in the building b office. seelf service password reet says my security answers are wrong. i cleared my cache and it didn't help. 3 of us in hr are affected. it's slowing me down. thanks in advance. sam - marketing",account_access,P3,account_access:11
+TCK-10186,"Hi, I'm in the Building B office. I got an email saying my password expires today with a liink to keep it. My cowworkers seem fine. It's pretty annoying. Thanks! Sam - Marketing",security_incident,P2,security_incident:11
+TCK-10187,attachments over 10mb won't send. our department can't use it either. we have a client demo in an hour.,email,P2,email:10
+TCK-10188,My second monitor is not detected. It's pretty annoying.,hardware,P3,hardware:2
+TCK-10189,the guest wifi password does not work for our visitor.,network_vpn,P3,network_vpn:9
+TCK-10190,"Hi IT, It was fine yesterday. The SSO page just loops back to the sign in screen. I already restarted. It's solwing me down. Thanks! J.",account_access,P3,account_access:7
+TCK-10191,"Hi IT, I'm in the Building B office. The printer is out of toner. I cleared my cache and it didn't help. No rush. Appreeciate it. Taylor",printer,P4,printer:5
+TCK-10192,vpn wont connect,network_vpn,P3,network_vpn:short1
+TCK-10193,self service password reset says my security answers are wrong.,account_access,P3,account_access:11
+TCK-10194,"Good morning, Not sure if this is the right place to ask. I am unable to log in to Outlook since my password reset this morning. I already restarted. It's just me as far as I know. It's slowing me down. Thank you Taylor",account_access,P3,account_access:12
+TCK-10195,helpdesk - i'm on my work laptop. could i get a distribution list created for the events team. sometime this week is fine. thank you chris r.,email,P3,email:11
+TCK-10196,I fogrot my password and can't login.,account_access,P3,account_access:0
+TCK-10197,I clicked a link in a suspicious email and entered my password. We have a client demo in an hour.,security_incident,P2,security_incident:1
+TCK-10198,my calendar invites aren't showing up for other people.,email,P4,email:5
+TCK-10199,The wifi in conference room B keeps dropping. I can't work at all.,network_vpn,P3,network_vpn:2
+TCK-10200,remote desktop to my office pc times out over the vpn. everyyone at the riverside branch has this. i have a deadline at 3pm.,network_vpn,P1,network_vpn:10
+TCK-10201,my computer sceen went back after installing updates. 3 of us in hr are affected. i can't work at all.,hardware,P2,hardware:12
+TCK-10202,printer jammed,printer,P3,printer:short0
+TCK-10203,I need access to the shared support mailbox.,network_vpn,P4,email:4
+TCK-10204,"good morning, it was fine yesterday. can you set up an out of office auto reply for me. not urgent. thanks! taylor",email,P4,email:7
+TCK-10205,mailbox full,email,P3,email:short2
+TCK-10206,Can I get VPN access set up for working from home. It's pretty annoying.,network_vpn,P3,network_vpn:8
+TCK-10207,"Hello, I'm in the Building B office. My password expired and the reset page gives an error. I rebooted twice. The entire office is affected. We are losing sales. Thanks! Taylor",account_access,P2,account_access:2
+TCK-10208,I'm locked out of my email account after the password change. A few people on my team have the same problem. No rush.,account_access,P4,account_access:9
+TCK-10209,the guest wifi password does not work for our visitor. we are losing sales.,network_vpn,P3,network_vpn:9
+TCK-10210,i cant print to the office mfp when i'm on the vpn at home. 3 of us in hr are affected.,network_vpn,P4,network_vpn:11
+TCK-10211,software center shows the install as failed. several people in sales noticed it too.,software_install,P2,software_install:8
+TCK-10212,my mouse is not working even with new batteries. it's just me as far as i know. it happens a couple times a day.,hardware,P3,hardware:7
+TCK-10213,no internet,network_vpn,P3,network_vpn:short2
+TCK-10214,"Hey team, I'm on my work laptop. Emails to billing@example.com are bouncing back. I cleared my cache and it didn't help. Thanks! Chris R.",software_install,P3,email:3
+TCK-10215,"good morning, it was fine yesterday. i need a distribution list created for the events team. our whole team will need it. just a question really. thx taylor",email,P4,email:11
+TCK-10216,The label copier in shipping prints blank labels. Please fix asap.,printer,P3,printer:9
+TCK-10217,The MFP says offline even though it's on. We have a client demo in an hour.,printer,P3,printer:2
+TCK-10218,Could I get Visio installed on my laptop. It happens a couple times a day.,software_install,P3,software_install:0
+TCK-10219,Helpdesk - This started after the update last night. The printer says offline even though it's on. I unplugged everything and plugged it back in. It's pretty annoying. Thanks! J.,printer,P3,printer:2
+TCK-10220,"i am unable to reach the shared drive, it says network path not found. this is blocking payroll today.",network_vpn,P3,network_vpn:4
+TCK-10221,"Teams wont install, it fails with error 1603. I haven't heard of anyone else having it. We have a client demo in an hour.",software_install,P3,software_install:2
+TCK-10222,mailbox full,email,P3,email:short2
+TCK-10223,laptop overheating,hardware,P3,hardware:short3
+TCK-10224,I forgot my password and can't login. Nobody in the bilding can use it. It's pretty annoying.,account_access,P2,account_access:0
+TCK-10225,"teams will not install, it fails with error 1603. my coworkers seem fine. whenever you get a chance.",software_install,P4,software_install:2
+TCK-10226,Can you add me to the marketing group so I can see their folders.,account_access,P4,account_access:10
+TCK-10227,"Good morning, I'm working from home today. I forgot my password and can't login. I rebooted twice. A few people on my team have the same problem. It's slowing me down. Thanks in advance. Alex (AP)",account_access,P3,account_access:0
+TCK-10228,Adobe Reader asks for an admin password to update. It's just me as far as I know. Please fix asap.,software_install,P3,software_install:4
+TCK-10229,the mfa code is not coming to my phone anymore. a few people on my team have the same problem.,account_access,P3,account_access:3
+TCK-10230,broken keyboard,hardware,P3,hardware:short2
+TCK-10231,"Good morning, I'm on my work laptop. I cannot scan to email from the copier. I already restarted. Thank you Sam - Marketing",printer,P3,printer:4
+TCK-10232,"Good morning, This started after the update last night. My password expired and the reset page gives an error. I cleared my cache and it didn't help. It happens a couple times a day. Thank you Marcus",account_access,P3,account_access:2
+TCK-10233,"Hi, I'm in the Building B office. Windows says my password is incorrect but I know it's right. I tried logging out and back in. Several people in sales noticed it too. It's slowing me down. Appreciate it. J.",account_access,P3,account_access:8
+TCK-10234,"Hello, Not sure if this is the right place to ask. The label printter in shipping prints blank labels. I cleared my cache and it didn't help. It happens a couple times a day. thx J.",printer,P2,printer:9
+TCK-10235,all my files have a weird extension and there's a ransom note. i have a deadline at 3pm.,security_incident,P1,security_incident:8
+TCK-10236,cant log in,account_access,P3,account_access:short3
+TCK-10237,install python pls!!,software_install,P3,software_install:short1
+TCK-10238,monitor not working,hardware,P3,hardware:short1
+TCK-10239,need password reset,account_access,P3,account_access:short6
+TCK-10240,"good morning, it was fine yesterday. chrome extensions are blocked and i need one for work. thank you chris r.",software_install,P4,software_install:10
+TCK-10241,my calendar invites aren't showing up for other people.,email,P3,email:5
+TCK-10242,teams install failed,software_install,P3,software_install:short3
+TCK-10243,can i get vpn access set up for working from home. not urgent.,network_vpn,P4,network_vpn:8
+TCK-10244,Can you add me to the marketing group so I can see their folders. Just a question really.,account_access,P4,account_access:10
+TCK-10245,Can you add the new color copier to my PC. Whenever you get a chance.,printer,P4,printer:6
+TCK-10246,dock not working!!,hardware,P3,hardware:short4
+TCK-10247,mailbox full,email,P3,email:short2
+TCK-10248,The MFA code isn't coming to my phone anymore.,account_access,P3,account_access:3
+TCK-10249,"Hi IT, I'm in the Building B office. My laptoop battery diees in undeer an hour. I unplugged everything and plugged it back in. It's jusst me as far as I know. Sometime this wek is fine. thx Priya",hardware,P4,hardware:4
+TCK-10250,I need access to the shared support mailbox.,email,P4,email:4
+TCK-10251,The label printer in shipping prints blank labels. This is blocking payroll today.,printer,P3,printer:9
+TCK-10252,double sided printing stopped working. i haven't heard of anyone else having it. this is blocking payroll today.,printer,P3,printer:8
+TCK-10253,account locked again,account_access,P3,account_access:short5
+TCK-10254,"good morning, i'm on my wrk laptop. can you install python and vs code for me. no rush. thanks! dana",printer,P4,software_install:1
+TCK-10255,I forgot my password and can't get in. 3 of us in HR are affected. This is bloocking payroll today.,account_access,P2,account_access:0
+TCK-10256,"i can't reach the shared drive, it sayys network path not found. 3 of us in hr are affected.",network_vpn,P4,network_vpn:4
+TCK-10257,"hi, this started after the update last night. windows says my password is incorrect but i know it's right. i rebooted twice. i haven't heard of anyone else having it. i can't work at all. thanks in advance. chris r.",account_access,P3,account_access:8
+TCK-10258,requesting access to the shared finance drive.,account_access,P4,account_access:5
+TCK-10259,The guest wifi password doesn't work for our visitor. My coworkers seem fine. I can work around it for now.,network_vpn,P3,network_vpn:9
+TCK-10260,Can you set up an out of office auto reply for me. Sometime this week is fine.,email,P4,email:7
+TCK-10261,"Good morning, Not sure if this is the right place to ask. The printer driver won't install on my computer. I unplugged everything and plugged it back in. thx Taylor",printer,P3,printer:10
+TCK-10262,"Hi IT, I'm in the Building B office. I need a distribution list created for the evetns team. It's pretty annoying. thx J.",email,P3,email:11
+TCK-10263,The wifi in conference room B keeps dropping. It's pretty annoying.,network_vpn,P3,network_vpn:2
+TCK-10264,The badge release copier won't read my card. The entire office is affected. Please fix asap.,printer,P1,printer:7
+TCK-10265,"Hi, I'm in the Building B office. I forgot my password and am unable to get in. I rebooted twice. My coworkers seem fine. We have a client demo in an hour. Thanks in advance. Taylor",account_access,P4,account_access:0
+TCK-10266,The SSO page just loops back to the sign in screen. Our department can't use it either. We have a client demo in an hour.,account_access,P2,account_access:7
+TCK-10267,GlobalProttect is stuck on connecting. The entire office is affected. It happens a couple times a day.,network_vpn,P2,network_vpn:5
+TCK-10268,i'm locked out of my email account after the password change. we are losing sales.,account_access,P3,account_access:9
+TCK-10269,Helpdeks - Not sure if this is the rigth place to ask. The ethernet port at my desk does not work. I tried logging out and back in. It's slowing me down. thx Taylor,network_vpn,P3,network_vpn:6
+TCK-10270,The docking station stopped charging my laptop. I can work around it for now.,hardware,P3,hardware:5
+TCK-10271,monitor not working,hardware,P3,hardware:short1
+TCK-10272,can you add me to the marketing group so i can see their folders. sometime this week is fine.,account_access,P4,account_access:10
+TCK-10273,We have a new hire starting Monday who needs an account set up.,account_access,P4,account_access:6
+TCK-10274,need adobe pro,software_install,P3,software_install:short4
+TCK-10275,vpn wont connect!!,network_vpn,P3,network_vpn:short1
+TCK-10276,can you install python and vs code for me. the new interns need the same thing.,software_install,P4,software_install:1
+TCK-10277,email bouncing,email,P3,email:short3
+TCK-10278,Helpdesk - It was fine yesterday. The laptop fan is super loud and it gets really hot. I rebooted twice. 3 of us in HR are affected. Appreciate it. Chris R.,hardware,P3,hardware:8
+TCK-10279,"hey team, it was fine yesterday. internet is really slow today. i unplugged everything and plugged it back in. several people in sales noticed it too. i can't work at all. thx j.",network_vpn,P2,network_vpn:3
+TCK-10280,"hi it, i'm working from home today. the guest wifi password doesn't work for our visitor. i cleared my cache and it didn't help. thanks in advance. dana",network_vpn,P3,network_vpn:9
+TCK-10281,I can't scan to email from the copier. It's jut me as far as I know.,printer,P4,printer:4
+TCK-10282,could i get access to the shared finance drive. not urgent.,account_access,P4,account_access:5
+TCK-10283,requesting a license for adobe acrobat pro. just a question really.,software_install,P4,software_install:5
+TCK-10284,"Good morning, It was fiine yesterday. My password expired and the reset page gives an error. I rebooted twice. Nothing works. Appreciate it. Alex (AP)",account_access,P3,account_access:2
+TCK-10285,The guest wifi password doesn't work for our visitor. My coworkers seem fine. It happens a couple times a day.,network_vpn,P3,network_vpn:9
+TCK-10286,"Good morning, I'm on my work laptop. Teams won't install, it fails with error 1603. I cleared my cache and it didn't help. Whenever you get a chance. thx J.",software_install,P4,software_install:2
+TCK-10287,password expired,account_access,P3,account_access:short2
+TCK-10288,"Hi, I'm working from home today. Windows sas my password is incorrect but I know it's right. I already restarted. It's just me as far as I know. It happens a couple times a day. thx J.",account_access,P3,account_access:8
+TCK-10289,The MFP driver won't install on my PC. It's slowing me down.,printer,P4,printer:10
+TCK-10290,teams install failed,software_install,P3,software_install:short3
+TCK-10291,Prints come out with streaks and faded lines. It's pretty annoying.,printer,P3,printer:3
+TCK-10292,locked out,account_access,P3,account_access:short1
+TCK-10293,pw reset pls,account_access,P3,account_access:short0
+TCK-10294,pw reset pls,account_access,P3,account_access:short0
+TCK-10295,my laptop screen went blakc after installing updates. the entire office is affected. i have a deadline at 3pm.,hardware,P1,hardware:12
+TCK-10296,Helpdesk - Not sure if this is the right place to ask. GlobalProtect is stuck on connecting. I unplugged everything and plugged it back in. My coworkers seem fine. Thank you Sam - Marketing,network_vpn,P3,network_vpn:5
+TCK-10297,My mailbox is full and I cannot send. A few people on my team have the same problem.,email,P3,email:2
+TCK-10298,laptop overheating asaap,hardware,P3,hardware:short3
+TCK-10299,Software center shows the instaall as failed. Our department can't use it either.,software_install,P3,software_install:8
+TCK-10300,"I can't reach the file share, it says network path not found. The whole accounting team is seeing this. It's pretty annoying.",network_vpn,P3,network_vpn:4
+TCK-10301,"Hello, This started after the update last night. Can I get a second monitor for my desk. The new interns need the same thing. Appreciate it. J.",hardware,P4,hardware:9
+TCK-10302,I cannot connect to the vpn from home. My coworkers seem fine. It's slowing me down.,network_vpn,P3,network_vpn:1
+TCK-10303,The docking station stopped charging my PC.,hardware,P3,hardware:5
+TCK-10304,"hi it, i'm on my work laptop. the mfp on the 2nd floor is jammed. i already restarted. the whole accounting team is seeing this. this is blocking payroll today. thanks! j.",printer,P2,printer:0
+TCK-10305,outlook password prompt,email,P3,email:short4
+TCK-10306,I need access to the shared finance drive.,account_access,P4,account_access:5
+TCK-10307,Word freezes every time I try to save. We are losing sales.,software_install,P3,software_install:11
+TCK-10308,Word freezes every time I try to save. It's just me as far as I know. Please fix asap.,software_install,P3,software_install:11
+TCK-10309,email bouncing,email,P3,email:short3
+TCK-10310,"good morning, i'm in the building b office. word freezes every time i try to save. i cleared my cache and it didn't help. thanks in advance. marcus",software_install,P3,software_install:11
+TCK-10311,need password reset,account_access,P3,account_access:short6
+TCK-10312,Can I get a second monitor for my desk. A few people on my team need this too. No rush.,hardware,P4,hardware:9
+TCK-10313,i am unable to log in to outlook since my password reset this morning. my coworkers seem fine. we are losing sales.,account_access,P3,account_access:12
+TCK-10314,Excel keeps crashing when I open large files. My coworkers seme fine.,software_install,P4,software_install:3
+TCK-10315,need visio,software_install,P3,software_install:short0
+TCK-10316,The wifi in conference room B is constantly dropping. 3 of us in HR are affected. It's slowing me down.,network_vpn,P3,network_vpn:2
+TCK-10317,Attachments oveer 10MB will not send. Please fix asap.,hardware,P3,email:10
+TCK-10318,I can't print to the office MFP when I'm on the VPN at home.,network_vpn,P4,network_vpn:11
+TCK-10319,"Hey team, It was fine yesterday. Can I get VPN access set up for working from home. Thanks! Alex (AP)",network_vpn,P4,network_vpn:8
+TCK-10320,The accounting app will not open after the update. Nobody in the building can use it.,software_install,P4,software_install:6
+TCK-10321,"Hello, I'm on my work laptop. My second monitor isn't detected. I tried logging out and back in. I haven't heard of anyone else having it. Thanks! Priya",hardware,P4,hardware:2
+TCK-10322,My laptop battery dies in under an hour. It's just me as far as I know. It happens a couple times a day.,hardware,P3,hardware:4
+TCK-10323,clicked a bad link,security_incident,P2,security_incident:short1
+TCK-10324,zoom says the version is too old and won't let me join. it's company wide.,software_install,P2,software_install:7
+TCK-10325,i'd like a distribution lisst created for the events team.,email,P4,email:11
+TCK-10326,my second display is not detected. i haven't heard of anyone else having it. i can work around it for now.,hardware,P4,hardware:2
+TCK-10327,laptop overheating!!,hardware,P3,hardware:short3
+TCK-10328,cant log in,account_access,P3,account_access:short3
+TCK-10329,i forgot my password and can't log in. the whole accounting team is seeing this. whenever you get a chance.,account_access,P4,account_access:0
+TCK-10330,Websites won't load but I'm connected to the network. I haven't heard of anyone else having it. I have a deadline at 3pm.,printer,P3,network_vpn:7
+TCK-10331,Internet is really slow today. It's just me as far as I know. Please fix asap.,network_vpn,P3,network_vpn:3
+TCK-10332,"Hi IT, This started after the update last night. Requesting a distribution list created for the events team. Appreciate it. Marcus",email,P3,email:11
+TCK-10333,GlobalProtect is stuck on connecting.,network_vpn,P3,network_vpn:5
+TCK-10334,"Hi IT, I'm working from home today. The keyboard is missing keys and some don't type. I already restarted. Our department can't use it either. Thanks! J.",hardware,P4,hardware:3
+TCK-10335,The mail app is constantly asking for my password.,email,P3,email:0
+TCK-10336,Helpdesk - I'm in the Building B office. The badge release printer wont read my card. I unplugged everything and plugged it back in. Everyone at the Riverside branch has this. It happens a couple times a day. Thanks! Alex (AP),hardware,P2,printer:7
+TCK-10337,"Hey team, I'm working from home today. My notebook screen went black after installing updates. I unplugged everything and plugged it back in. Just a question really. Thank you Marcus",hardware,P4,hardware:12
+TCK-10338,the sso page jsut loops bacck to the sign in screen. everyone at the riverside branch has this. it's pretty annoying.,account_access,P2,account_access:7
+TCK-10339,there's a popup saying my computer is infected and to call a number. my coworkkers seem fine. thiis is blocking payroll today.,security_incident,P2,security_incident:2
+TCK-10340,websites will not load but i'm connected to the network. a few people on my team havve the same problem. this is blocking payroll today.,network_vpn,P2,network_vpn:7
+TCK-10341,I'm locked out of my email account after the password change. It's pretty annoying.,account_access,P3,account_access:9
+TCK-10342,"hi it, i'm on my work laptop. antivirus quarantined something called trojan on my notebook. i have a deadline at 3pm. appreciate it. j.",security_incident,P2,security_incident:7
+TCK-10343,the printer is out of toner.,printer,P3,printer:5
+TCK-10344,excel crashing,software_install,P3,software_install:short2
+TCK-10345,i spilled coffee on my keyboard. it's just me as far as i know. i have a deadline at 3pm.,hardware,P3,hardware:6
+TCK-10346,my computer screen went black after installing updates.,hardware,P3,hardware:12
+TCK-10347,I got a new mobile and need to move my authenticator app. Our whhole team will need it. No rush.,account_access,P4,account_access:4
+TCK-10348,Remote desktop to my office PC times out over the remote access. Sometime this week is fine.,network_vpn,P4,network_vpn:10
+TCK-10349,My remote access keeps disconnecting every few minutes. It happens a couple times a day.,network_vpn,P3,network_vpn:0
+TCK-10350,locked out!!,account_access,P3,account_access:short1
+TCK-10351,printer jammed urgent,printer,P3,printer:short0
+TCK-10352,"Good morning, Not sure if this is the right place to ask. The label MFP in shipping prints blank labels. I cleared my cache and it didn't help. Everyone at the Riverside branch has this. It happens a couple times a day. Thanks in advance. Dana",printer,P2,printer:9
+TCK-10353,requesting a license for adobe acrobat pro. just a question really.,software_install,P4,software_install:5
+TCK-10354,"Hi, I'm working from home today. I am unable to scan to email from the copier. I already restarted. Please fix asap. Thanks in advance. Dana",printer,P4,printer:4
+TCK-10355,The accounting app will not open after the update. I haven't heard of anyone else having it.,software_install,P4,software_install:6
+TCK-10356,password expired,account_access,P3,account_access:short2
+TCK-10357,the copier says offline even though it's on. we have a client demo in an hour.,printer,P3,printer:2
+TCK-10358,vpn disconnecting,network_vpn,P3,network_vpn:short4
+TCK-10359,Helpdesk - I'm on my work laptop. Requesting the VPN client installed on my new machine. Whenever you get a chance. Appreciate it. Taylor,software_install,P4,software_install:12
+TCK-10360,The ethernet port at my desk doesn't work. My coworkers seem fine. We are losing sales.,network_vpn,P3,network_vpn:6
+TCK-10361,Can you add the new color copier to my machine. Sometime this week is fine.,printer,P4,printer:6
+TCK-10362,mailbox full,email,P2,email:short2
+TCK-10363,pw reset pls,account_access,P3,account_access:short0
+TCK-10364,outlook password prompt,email,P3,email:short4
+TCK-10365,Helpdesk - Not sure if this is the right place to ask. My password expired and the reset page gives an error. I rebooted twice. thx Alex (AP),account_access,P3,account_access:2
+TCK-10366,remote desktop to my office pc times out over the vpn. 3 of us in hr are affected.,network_vpn,P3,network_vpn:10
+TCK-10367,Websites wont load but I'm connected to the network. The entire office is affected. We have a client demo in an hour.,network_vpn,P1,network_vpn:7
+TCK-10368,Requesting Visio installed on my notebook. No rush.,software_install,P4,software_install:0
+TCK-10369,Double sided printing quit working. A few people on my team have the same problem. It's slowing me down.,printer,P3,printer:8
+TCK-10370,Helpdesk - I'm on my work laptop. Could I get a license for Adobe Acrobat Pro. thx Marcus,software_install,P4,software_install:5
+TCK-10371,"Hi IT, I'm on my work laptop. Attachments over 10MB won't send. I cleareed my cache and it didn't help. I haven't heard of anyone else having it. I can wrk around it for now. Tahnk you Dana",email,P3,email:10
+TCK-10372,print queue stukc,account_access,P3,printer:short4
+TCK-10373,"Hi, I'm working from home today. My print jobs are stuck in the queue. I already restarted. I haven't heard of anyone else having it. URGENT. Thanks! J.",printer,P3,printer:1
+TCK-10374,"Hello, I'm working from home today. The guest wifi password doesn't work for our visitor. I tried logging out and back in. My coworkers seem fine. It happens a couple times a day. Thank you Sam - Marketing",network_vpn,P3,network_vpn:9
+TCK-10375,"good morning, i'm working from home today. i'm locked out of my email account after the password change. i already restarted. it's just me as far as i know. please fix asap. appreciate it. chris r.",account_access,P3,account_access:9
+TCK-10376,Hepldesk - It was fine yesterday. Can I get Tableau installed for a project. Thanks! Alex (AP),software_install,P4,software_install:9
+TCK-10377,my notebook battery dies in under an hour. we have a client demo in an hour.,hardware,P3,hardware:4
+TCK-10378,I need the vpn client installed on my new computer. Our whole team will need it. No rush.,software_install,P4,software_install:12
+TCK-10379,i'd like access to the shared finance drive.,account_access,P4,account_access:5
+TCK-10380,"Hello, It was fine yesterday. Taems wont install, it fails with error 1603. I rebooted twice. Thank you Sam - Marketing",software_install,P3,software_install:2
+TCK-10381,"hi, it was fine yesterday. i clicked a link in a suspicious email and entered my password. urgent. thanks in advance. chris r.",security_incident,P2,security_incident:1
+TCK-10382,The keyboard is missing keys and some don't type. I haven't heard of anyone else having it.,hardware,P3,hardware:3
+TCK-10383,All my files have a weird extension and there's a ransom note. I have a deadline at 3pm.,security_incident,P1,security_incident:8
+TCK-10384,my account is locked out after too many attempts. urgent.,account_access,P3,account_access:1
+TCK-10385,laptop overheating,hardware,P3,hardware:short3
+TCK-10386,We have a new hire starting Monday who needs an account set up. A few people on my team need this too. Not urgent.,account_access,P4,account_access:6
+TCK-10387,The docking station stopped charging my laptop. A few people on my team have the same problem. This is blocking payroll today.,hardware,P2,hardware:5
+TCK-10388,Email on my cell stopped syncing. Our department can't use it either. URGENT.,email,P2,email:8
+TCK-10389,could i get visio installed on my computer.,software_install,P4,software_install:0
+TCK-10390,"good morning, i'm working from home today. i clicked a linnk in a suspicious email and entered my password. it's just me as far as i know. please fix asap. thanks! marcus",security_incident,P2,security_incident:1
+TCK-10391,print queue stuck,printer,P3,printer:short4
+TCK-10392,email on my mobile quit syncing. my coworkers seem fine.,email,P3,email:8
+TCK-10393,"hello, i'm on my work laptop. self service password reset says my security answers are wrong. i rebooted twice. it's just me as far as i know. i can't work at all. thx priya",account_access,P3,account_access:11
+TCK-10394,"Hello, Not sure if this is the right place to ask. My mailbox is full and I cannot send. I cleared my cache and it didn't help. Appreciate it. Sam - Marketing",email,P3,email:2
+TCK-10395,i forgot my password and cant log in. my coworkers seem fine. it's slowing me down.,account_access,P3,account_access:0
+TCK-10396,laptop wont turn on,hardware,P3,hardware:short0
+TCK-10397,I'm locked out of my email account after the password change. We are losing sales.,account_access,P3,account_access:9
+TCK-10398,Helpdesk - It was fine yesterday. Could I get the VPN client installed on my new laptop. Not urgent. Appreciate it. Sam - Marketing,software_install,P4,software_install:12
+TCK-10399,Windows says my password is incorrect but I know it's right. It happens a couple times a day.,account_access,P2,account_access:8
+TCK-10400,remote desktop to my office pc times out over the vpn. i can work around it for now.,network_vpn,P3,network_vpn:10
+TCK-10401,the label printer in shipping prints blank labels. my coworkers seem fine. we have a client demo in an hour.,printer,P3,printer:9
+TCK-10402,virus popup,security_incident,P2,security_incident:short2
+TCK-10403,laptop wont turn on,hardware,P3,hardware:short0
+TCK-10404,GlobalProtect is stuck on connecting. Several people in sales noticed it too. Please fix asap.,network_vpn,P2,network_vpn:5
+TCK-10405,locked out,account_access,P3,account_access:short1
+TCK-10406,my print jobs are stuck in the queue. it's just me as far as i know.,printer,P4,printer:1
+TCK-10407,the printer is out of toner. it's just me as far as i know.,printer,P3,printer:5
+TCK-10408,laptop overheating,hardware,P3,hardware:short3
+TCK-10409,network slow urgent,network_vpn,P3,network_vpn:short5
+TCK-10410,My account is locked out after too many attempts. I haven't heard of anyone else having it. I can work around it for now.,account_access,P3,account_access:1
+TCK-10411,"Hello, This started after the update last night. I am unable to login to the mail app since my password reset this morning. I unplugged everything and plugged it back in. I have a deadline at 3pm. thx Priya",account_access,P3,account_access:12
+TCK-10412,vpn wont connect,network_vpn,P3,network_vpn:short1
+TCK-10413,Adobe Reader asks for an admin password to update. This is blocking payroll today.,software_install,P3,software_install:4
+TCK-10414,printer out of toner,printer,P3,printer:short3
+TCK-10415,"teams won't install, it fails with error 1603. it's slowing me down.",software_install,P3,software_install:2
+TCK-10416,Helpdesk - It was fine yesterday. We have a new hire starting Monday who needs an account set up. It's pretty annoying. Appreciate it. Sam - Marketing,account_access,P3,account_access:6
+TCK-10417,"Hello, I'm on my work laptop. I can't connect to the vpn frm home. I already restarted. I can work around it for now. Appreciate it. Sam - Marketing",network_vpn,P3,network_vpn:1
+TCK-10418,my account is locked out after too many attempts. it's slowing me down.,account_access,P3,account_access:1
+TCK-10419,email on my phone quit syncing. our department can't use it either. it happens a couple times a day.,email,P3,email:8
+TCK-10420,need password reset,account_access,P3,account_access:short6
+TCK-10421,GlobalProtect is stuck on connecting. It's just me as far as I know. Please fix asap.,network_vpn,P3,network_vpn:5
+TCK-10422,no internet asap,network_vpn,P3,network_vpn:short2
+TCK-10423,The docking station stopped charging my laptop. I haven't heard of anyone else having it. It happens a couple times a day.,hardware,P3,hardware:5
+TCK-10424,websites will not load but i'm connected to the network. it's just me as far as i know. sometime this week is fine.,network_vpn,P4,network_vpn:7
+TCK-10425,cant print,printer,P3,printer:short2
+TCK-10426,"Hi, This started after the update last night. Windows says my password is incorrect but I know it's right. I rebooted twice. Our department can't use it either. It happens a couple times a day. Thanks in advance. Priya",account_access,P3,account_access:8
+TCK-10427,Word freezes every time I try to save. It's company wide. We are losing sales.,software_install,P1,software_install:11
+TCK-10428,excel crashing,software_install,P3,software_install:short2
+TCK-10429,i can't scn to email from the copier. this is blocking payroll today.,printer,P4,printer:4
+TCK-10430,"Hi IT, This started after the update last night. Self service password reset says my security answers are wrong. I unplugged everything and plugged it back in. It's just me as far as I know. We are losing sales. thx Marcus",account_access,P3,account_access:11
+TCK-10431,i'm not receiving any emails since this morning.,email,P3,email:1
+TCK-10432,laptop overheating,hardware,P3,hardware:short3
+TCK-10433,Can you install Python and VS Code for me.,software_install,P4,software_install:1
+TCK-10434,"hi it, i'm on my work laptop. my laptop won't turn on at all. i rebooted twice. my coworkers seem fine. not urgent. thanks! j.",hardware,P4,hardware:0
+TCK-10435,I clicked a link in a suspicious email and entered my password. Nobody in the bilding can use it. Please fix asap.,security_incident,P1,security_incident:1
+TCK-10436,My print jobs are stuck in the queue. Several people in sales noticed it too. It happens a couple times a day.,printer,P3,printer:1
+TCK-10437,account locked again!!,account_access,P3,account_access:short5
+TCK-10438,vpn wont connect,network_vpn,P3,network_vpn:short1
+TCK-10439,My calendar invites aren't showing up for other people. It's just me as far as I know.,email,P4,email:5
+TCK-10440,"Hi, I'm on my work laptop. I'm lockeed out of my email account after the password change. I unplugged everything and plugged it back in. Appreciate it. J.",account_access,P4,account_access:9
+TCK-10441,"good morning, i'm in the building b office. i cannot log in to outlook since my password reset this morning. i tried logging out and back in. i can work around it for now. appreciate it. priya",account_access,P3,account_access:12
+TCK-10442,Someone called pretending to be IT and asked for my MFA code.,security_incident,P2,security_incident:5
+TCK-10443,broken keyboard,hardware,P3,hardware:short2
+TCK-10444,printer offline,printer,P3,printer:short1
+TCK-10445,The wifi in conference room B keeps dropping.,network_vpn,P3,network_vpn:2
+TCK-10446,teams install failed,software_install,P3,software_install:short3
+TCK-10447,self service password reset says my security answers are wrong. i have a deadline at 3pm.,account_access,P3,account_access:11
+TCK-10448,"Hi IT, Not sure if this is the right place to ask. The guest wifi password doesn't work for our visitor. I rebooted twice. Just a question really. Thanks! Sam - Marketing",network_vpn,P3,network_vpn:9
+TCK-10449,i got an email saying my password expires today with a link to keep it.,security_incident,P2,security_incident:11
+TCK-10450,"Hi IT, Not sure if this is the right place to ask. I can't scan to email from the copier. I cleared my cache and it didn't help. My coworkers seem fine. We have a client demo in an hour. Thank you Taylor",printer,P3,printer:4
+TCK-10451,My email password works on the website but not in the the mail app app. It's pretty annoying.,email,P3,email:12
+TCK-10452,I think I left my work notebook on the train. My coworkers seem fine. Please fix asap.,security_incident,P2,security_incident:10
+TCK-10453,word freezes every time i try to save. it's just me as far as i know. i can't work at all.,software_install,P3,software_install:11
+TCK-10454,I need access to the shared support mailbox. It's slowing me down.,email,P3,email:4
+TCK-10455,need visio asap,software_install,P3,software_install:short0
+TCK-10456,"I accidentally deleted a folder in Outlook, can it be restored.",email,P4,email:9
+TCK-10457,"Hello, It was fine yesterday. Self sevrice password reset says my securrity answers are wrong. I rebooted twice. Nobody in the building can use it. Sometime this week is fine. Thank you Marcus",account_access,P4,account_access:11
+TCK-10458,suspicious login alert,security_incident,P2,security_incident:short3
+TCK-10459,"Hi IT, It was fine yesterday. Can you set up an out of office auto reply for me. Sometime this week is fine. Thanks! Alex (AP)",email,P4,email:7
+TCK-10460,I got an email saying my password expires today with a link to keep it. I can work around it for now.,security_incident,P2,security_incident:11
+TCK-10461,Chrome extensions are blocked and I need one for work.,software_install,P4,software_install:10
+TCK-10462,"Hi IT, I'm on my work laptop. Can I get a second screen for my desk. Sometime this week is fine. Appreciate it. Marcus",hardware,P4,hardware:9
+TCK-10463,"hello, i'm in the building b office. my calendar invites aren't showing up for other people. i unplugged everything and plugged it back in. the entire office is affected. thx taylor",email,P2,email:5
+TCK-10464,"Hi, Not sure if this is the right place to ask. My laptop screen went black after installing updates. I already restarted. I can't work at all. Thanks in advance. Marcus",hardware,P4,hardware:12
+TCK-10465,excel crashing,software_install,P3,software_install:short2
+TCK-10466,"Good morning, It was fine yesterday. Teams won't install, it fails with error 1603. I unplugged everything and plugged it back in. 3 of us in HR are affected. Appreciate it. Priya",software_install,P3,software_install:2
+TCK-10467,The wifi in conference room B is constantly dropping. It's pretty annoying.,network_vpn,P3,network_vpn:2
+TCK-10468,The docking station stopped charging my laptop. I have a deadline at 3pm.,hardware,P3,hardware:5
+TCK-10469,Could I get the vpn client installed on my new machine. Sometime this weke is fine.,software_install,P4,software_install:12
+TCK-10470,Could I get a license for Adobe Acrobat Pro.,software_install,P4,software_install:5
+TCK-10471,Helpdesk - Not sure if this is the right place to ask. Can I get a second monitor for my desk. It's pretty annoying. thx Priya,hardware,P3,hardware:9
+TCK-10472,"good morning, it was fine yesterday. my calendar invites aren't showing up for other people. i already restarted. my coworkers seem fine. we have a client demo in an hour. appreciate it. j.",email,P3,email:5
+TCK-10473,Adobe Reader asks for an admin password to update.,software_install,P3,software_install:4
+TCK-10474,Zoom says the version is too old and won't let me join. It's just me as far as I know. It's slowing me down.,software_install,P3,software_install:7
+TCK-10475,I'm not receiving any emails since this morning. This is blocking payroll today.,email,P3,email:1
+TCK-10476,dock not working,hardware,P3,hardware:short4
+TCK-10477,dock not working,hardware,P3,hardware:short4
+TCK-10478,"Hello, I'm in the Building B office. The badge release MFP won't read my card. I cleared my cache and it didn't help. The whole accounting team is seeing this. thx Marcus",printer,P3,printer:7
+TCK-10479,Chrome extensions are blocked and I need one for work. A few people on my team need this too.,software_install,P4,software_install:10
+TCK-10480,the mfa code isn't coming to my phone anymore. it's company wide. it happens a couple times a day.,account_access,P2,account_access:3
+TCK-10481,i got an alert about a sign in from a country i've never been to. i hae a deadline at 3pm.,security_incident,P2,security_incident:3
+TCK-10482,locked out urgent,account_access,P3,account_access:short1
+TCK-10483,the screen on my notebook is flickering.,hardware,P3,hardware:1
+TCK-10484,Someone called prteending to be IT and asked for my MFA code. It happens a couple times a day.,security_incident,P2,security_incident:5
+TCK-10485,the printer says offline even though it's on. sometime this week is fine.,printer,P4,printer:2
+TCK-10486,"hey team, not sure if this is the right place to ask. my vpn keeps on disconnecting every few minutes. i rebooted twice. no rush. thank you marcus",network_vpn,P4,network_vpn:0
+TCK-10487,excel crashing,software_install,P2,software_install:short2
+TCK-10488,I forgot my password and can't log in. Our department can't use it either. It's slowing me down.,account_access,P3,account_access:0
+TCK-10489,"hello, i'm on my work laptop. we have a new hire starting monday who needs an account set up. thanks! chris r.",account_access,P3,account_access:6
+TCK-10490,The keyboard is missing keys and some don't type.,hardware,P3,hardware:3
+TCK-10491,i can't scan to emaail from the copier. i can work around it for now.,hardware,P3,printer:4
+TCK-10492,Can you set up an out of office auto reply for me.,email,P4,email:7
+TCK-10493,need adobe pro,software_install,P3,software_install:short4
+TCK-10494,Websites will not load but I'm connected to the network. It happens a couple times a day.,network_vpn,P3,network_vpn:7
+TCK-10495,I forgot my password and can't log in. It's slowing me down.,account_access,P3,account_access:0
+TCK-10496,need visio,software_install,P3,software_install:short0
+TCK-10497,pw reset pls,account_access,P3,account_access:short0
+TCK-10498,dock not working,hardware,P3,hardware:short4
+TCK-10499,dock not working,hardware,P3,hardware:short4
+TCK-10500,not getting emails,email,P3,email:short0
+TCK-10501,can you add me to the marketing group so i can see their folders. sometime this week is fine.,account_access,P4,account_access:10
+TCK-10502,remote desktop to my office pc times out over the vpn. the whole accounting team is seeing this. it's pretty annoying.,network_vpn,P3,network_vpn:10
+TCK-10503,outlook not working,email,P3,email:short1
+TCK-10504,"good morning, i'm on my work laptop. i can't get in to the mial app since my password reset this morning. i unplugged everything and plugged it back in. please fix asap. appreciate it. sam - marketing",account_access,P4,account_access:12
+TCK-10505,The MFA code is not coming to my moblie anymore. My coworkres seem fine.,account_access,P4,account_access:3
+TCK-10506,no internet,network_vpn,P3,network_vpn:short2
+TCK-10507,printer offline,printer,P3,printer:short1
+TCK-10508,"hi, this started after the updatte last night. my email password works on the website but not in the outlook app. i tried logging out and back in. i haven't heard of anyone else having it. please fix asap. thank you chris r.",email,P3,email:12
+TCK-10509,no internet,network_vpn,P3,network_vpn:short2
+TCK-10510,Requesting access to the sared finance drive. Just a question really.,account_access,P4,account_access:5
+TCK-10511,locked out,account_access,P3,account_access:short1
+TCK-10512,print queue stuck,printer,P3,printer:short4
+TCK-10513,could i get access to the shared finance drive.,account_access,P4,account_access:5
+TCK-10514,Can I get vpn access set up for working from home. Whenever you get a chance.,network_vpn,P4,network_vpn:8
+TCK-10515,printer offine,printer,P3,printer:short1
+TCK-10516,My laptop battery dies in under an hour. We have a client demo in an hour.,hardware,P3,hardware:4
+TCK-10517,can you add the new color copier to my notebook. our whole team will need it. just a question really.,printer,P4,printer:6
+TCK-10518,"hi it, it was fine yesterday. i'm locked out of my email account after the password change. i tried logging out and back in. my coworkers seem fine. this is blocking payroll today. appreciate it. dana",account_access,P3,account_access:9
+TCK-10519,"Hi IT, It was fine yesterday. Teams won't install, it fails with error 1603. I rebooted twice. It's just me as far as I know. It happens a couple times a day. Thank you Alex (AP)",software_install,P3,software_install:2
+TCK-10520,pw reset pls,account_access,P3,account_access:short0
+TCK-10521,could i get visio installed on my laptop.,software_install,P4,software_install:0
+TCK-10522,need adobe pro,software_install,P3,software_install:short4
+TCK-10523,helpdesk - not sure if this is the right place to ask. excel is constantly crashing when i open large files. i rebooted twice. all users on the 3rd floor are down. we are losing sales. thanks in advance. marcus,software_install,P1,software_install:3
+TCK-10524,"I am unable to reach the shaerd drive, it says network path not found. We are losing sales.",network_vpn,P3,network_vpn:4
+TCK-10525,my mouse is not working even with new batteries. the whole accounting team is seeing this.,hardware,P3,hardware:7
+TCK-10526,i forgot my password and cannot log in. several people in sales noticed it too. urgent.,account_access,P2,account_access:0
+TCK-10527,I'm not receiving any emails since this morning. It's just me as far as I know. It happens a couple times a day.,email,P3,email:1
+TCK-10528,i forgot my password and can't login. we have a client demo in an hour.,account_access,P3,account_access:0
+TCK-10529,the guest wifi password doesn't work for our visitor. it's jusst me as far as i know. it's pretty annoying.,network_vpn,P3,network_vpn:9
+TCK-10530,The screen on my laptop is flickering. Several people in sales noticed it too. It's slowing me down.,hardware,P3,hardware:1
+TCK-10531,Someoe called pretending to be IT and asked for my MFA code. I haven't heard of anyone else having it. It happens a couple times a day.,security_incident,P2,security_incident:5
+TCK-10532,mailbox full,email,P3,email:short2
+TCK-10533,"Hi IT, Not sure if thhis is the right place to ask. Teams won't install, it fails with error 1603. I cleaerd my cache and it didn't help. It's slwoing me down. Thank you Sam - Marketing",software_install,P3,software_install:2
+TCK-10534,zoom says the version is too old and will not let me join. it happens a couple times a day.,software_install,P3,software_install:7
+TCK-10535,"I found a USB stick in the parking lot, should I plug it in. My coworkers seem fine. It happens a couple times a day.",security_incident,P2,security_incident:6
+TCK-10536,laptop overheating,hardware,P3,hardware:short3
+TCK-10537,"I cannot reach the shared drive, it says network path not found. It's just me as far as I know. It's pretty annoying.",network_vpn,P3,network_vpn:4
+TCK-10538,remote desktop to my office pc times out over the vpn. the entire office is affected. we are losing sales.,network_vpn,P1,network_vpn:10
+TCK-10539,Helpdesk - This started after the update last night. The docking station stopped charging my laptop. I cleared my cache and it didn't help. It's slowing me down. thx Dana,hardware,P3,hardware:5
+TCK-10540,Can I get a second screen for my desk.,hardware,P4,hardware:9
+TCK-10541,Prints come out with streaks and faded lines. All users on the 3rd floor are down. Please fix asap.,printer,P1,printer:3
+TCK-10542,My email password works on the website but not in the the mail app app. It's company wide.,email,P1,email:12
+TCK-10543,adobe reader asks for an admin password to update. 3 of us in hr are affected. we have a client demo in an hour.,software_install,P2,software_install:4
+TCK-10544,"Hello, This started affter the update last night. Teams won't install, it falis with error 1603. I cleeared my cache and it didn't help. Thanks! Priya",software_install,P3,software_install:2
+TCK-10545,"hey team, this started after the update last night. can i get tableau installed for a project. thx taylor",software_install,P4,software_install:9
+TCK-10546,self service password reset says my security answers are wrong. it's slowing me down.,account_access,P3,account_access:11
+TCK-10547,Remote desktop to my office PC times out over the VPN. A few people on my team have the same problem.,network_vpn,P4,network_vpn:10
+TCK-10548,I think I left my work laptop on the train. This is blocking payroll today.,security_incident,P2,security_incident:10
+TCK-10549,"Hi IT, I'm in the Building B office. Can I get a second screen for my desk. Sometime this week is fine. Appreciate it. Priya",hardware,P4,hardware:9
+TCK-10550,network slw,network_vpn,P3,network_vpn:short5
+TCK-10551,helpdesk - i'm on my work laptop. can you install python and vs code for me. it's pretty annoying. thank you marcus,software_install,P3,software_install:1
+TCK-10552,Can I get remote access access set up for working from home. A few people on my team need thhis too. No rush.,network_vpn,P4,network_vpn:8
+TCK-10553,Remoe desktop to my office PC times out over the VPN. It's company wide. URGENT.,network_vpn,P1,network_vpn:10
+TCK-10554,Can I get a second monitor for my desk. Sometime this week is fine.,hardware,P4,hardware:9
+TCK-10555,helpdesk - i'm in the building b office. globalprotect is stck on connecting. i already restarted. appreciate it. taylor,network_vpn,P3,network_vpn:5
+TCK-10556,"Hello, This started after the update last night. I can't print to the office printer when I'm on the VPN at home. I tried logging out and back in. Our department can't use it either. Thanks in advance. Priya",network_vpn,P3,network_vpn:11
+TCK-10557,laptop wont turn on,hardware,P3,hardware:short0
+TCK-10558,"Hi IT, This started after the update last night. Remote desktop to my office PC times out over the VPN. I rebooted twice. A few people on my team have the same problem. Sometime this week is fine. thx Taylor",network_vpn,P4,network_vpn:10
+TCK-10559,I can't print to the office printer when I'm on the VPN at home. This is blocking payroll today.,network_vpn,P3,network_vpn:11
+TCK-10560,I'm not receiving any emails since this morning. URGENT.,email,P3,email:1
+TCK-10561,"I accidentally deleted a folder in Outlook, can it be restored.",email,P4,email:9
+TCK-10562,"Hi, Not sure if this is the rigth place to ask. Double sided printing stopped working. I already restarted. It's slowing me down. Thank you Priya",printer,P3,printer:8
+TCK-10563,"Hello, Not sure if this is the right place to ask. I cant log in to Outlook since my password reset this morning. I tried logging out and back in. It's slowing me down. Thanks! J.",account_access,P3,account_access:12
+TCK-10564,account locked again,account_access,P3,account_access:short5
+TCK-10565,"Hey team, It was fine yesterday. I accidentally deleted a folder in the mail app, can it be restored. It's pretty annoying. Thanks! Marcus",email,P3,email:9
+TCK-10566,"Hi IT, I'm working from home today. The copier says offline even though it's on. I cleared my cache and it didn't help. A few people on my team have the same problem. This is blocking payroll today. Thank you Alex (AP)",printer,P2,printer:2
+TCK-10567,requesting access to the shared support mailbox. it happens a couple times a day.,email,P2,email:4
+TCK-10568,I got a new phone and need to move my authenticator app.,account_access,P4,account_access:4
+TCK-10569,"hey team, it was fine yesterday. excel keeps crashing when i open large files. i already restarted. whenever you get a chance. thanks! priya",software_install,P4,software_install:3
+TCK-10570,laptop overheating,hardware,P3,hardware:short3
+TCK-10571,I'm not receiving any emails since this morning.,email,P3,email:1
+TCK-10572,"Good morning, I'm in the Building B office. The laptop fan is super loud and it gets really hot. I unplugged everything and plugged it back in. The whole accounting team is seeing this. We have a client demo in an hour. Thanks! Sam - Marketing",hardware,P2,hardware:8
+TCK-10573,I can't connect to the VPN from home. It happens a couple times a day.,network_vpn,P3,network_vpn:1
+TCK-10574,i'm locked out of my emali account afer the password change. a few people on my team have the same problem. i haev a deadline at 3pm.,account_access,P2,account_access:9
+TCK-10575,Zoom says the version is too old and wont let me join. A few peple on my team have the same problem. I can work around it for now.,software_install,P3,software_install:7
+TCK-10576,The computer wifi card isn't showing up in device manager. The entire office is affected. It's pretty annoying.,hardware,P2,hardware:11
+TCK-10577,"hey team, it was fine yesterday. i cant print to the office printer when i'm on the vpn at home. i rebooted twice. it's just me as far as i know. thank you taylor",network_vpn,P3,network_vpn:11
+TCK-10578,Can you install Pythoon and VS Cde for me. The new interns need the same thing. Whenever you get a chance.,email,P4,software_install:1
+TCK-10579,I'm locked out of my email account after the password change. Nothing works.,account_access,P3,account_access:9
+TCK-10580,mailbox full,email,P3,email:short2
+TCK-10581,Can you add me to the marketing group so I can see their folders. No rush.,account_access,P4,account_access:10
+TCK-10582,mfa not working,account_access,P3,account_access:short4
+TCK-10583,remote desktop to my office pc times out over the remote access. several people in sales noticed it too.,network_vpn,P4,network_vpn:10
+TCK-10584,mfa not working asap,account_access,P3,account_access:short4
+TCK-10585,Software center shows the install as failed. 3 of us in HR are affected. It's slowing me down.,software_install,P3,software_install:8
+TCK-10586,can i get vpn access set up for working from home. whenever you get a chance.,network_vpn,P4,network_vpn:8
+TCK-10587,"Hey team, I'm on my wrk laptop. The MFA code isn't coming to my cell anymore. I unplugged everything and plugged it back in. It's just me as far as I know. We are losing sales. Thanks in advance. Alex (AP)",account_access,P3,account_access:3
+TCK-10588,helpdesk - it was fine yesterday. emails to billing@example.com are bouncing back. i rebooted twice. we are losing sales. thx priya,email,P3,email:3
+TCK-10589,printer out of toner,printer,P3,printer:short3
+TCK-10590,cant log in,account_access,P3,account_access:short3
+TCK-10591,"Hi IT, I'm working from home today. Can I get a sceond monitor for my desk. Thanks! Priya",hardware,P4,hardware:9
+TCK-10592,"Hello, I'm working frm home today. My second screen isn't detected. I already restarted. It's pretty annoying. Thanks! Taylor",hardware,P3,hardware:2
+TCK-10593,password expired,account_access,P3,account_access:short2
+TCK-10594,the mfp says offline even though it's on. i haven't heard of anyone else having it.,printer,P3,printer:2
+TCK-10595,Adobe Reader asks for an admin password to update. A few people on my team have the same problem.,software_install,P3,software_install:4
+TCK-10596,I am unable to login to the mail app since my password reset this morning. 3 of us in HR are affected.,account_access,P3,account_access:12
+TCK-10597,Software center shows the install as failed. It's just me as far as I know. It happens a couple times a day.,software_install,P3,software_install:8
+TCK-10598,the mfa code isn't coming to my phone anymore. the entire office is affected. i can't work at all.,account_access,P1,account_access:3
+TCK-10599,Windows says my password is incorrect but I knw it's right. Noobody in the building can use it. Whenever you get a chance.,account_access,P4,account_access:8
+TCK-10600,pw reset pls,account_access,P3,account_access:short0
+TCK-10601,my computer battery dies in under an hour. it's just me as far as i know. it's slowing me down.,hardware,P3,hardware:4
+TCK-10602,"hi, not sure if this is the right place to ask. zoom says the version is too old and will not let me join. i cleared my cache and it didn't help. it's slowing me down. thanks in advance. taylor",software_install,P3,software_install:7
+TCK-10603,account locked again,account_access,P3,account_access:short5
+TCK-10604,outlook search doesn't find anything older than a week. my coworkers seem fine.,email,P3,email:6
+TCK-10605,I cannot log in to outlook since my password reset this morning. It's company wide. I can't work at all.,account_access,P1,account_access:12
+TCK-10606,virus popup,security_incident,P2,security_incident:short2
+TCK-10607,GlobalProtect is stuck on connecting. The entire office is affected. It's slowing me down.,network_vpn,P3,network_vpn:5
+TCK-10608,printer offline!!,printer,P3,printer:short1
+TCK-10609,monitor not working,hardware,P3,hardware:short1
+TCK-10610,My second display isn't detected. I haven't heard of anyone else having it.,hardware,P3,hardware:2
+TCK-10611,"Hi IT, It was fine yesterday. I got a new mobile and need to move my authenticator app. It's pretty annoying. Thank you Marcus",account_access,P3,account_access:4
+TCK-10612,mailbox full,email,P3,email:short2
+TCK-10613,"Good morning, This started after the update last night. The printer is out of toner. I already restarted. Thank you Dana",printer,P3,printer:5
+TCK-10614,"Hey team, I'm working from home today. We have a new hire starting Monday who needs an account set up. Sometime this week is fine. Appreciate it. J.",account_access,P4,account_access:6
+TCK-10615,can you add me to the marketing group so i can see their folders.,account_access,P4,account_access:10
+TCK-10616,clicked a bad link,security_incident,P2,security_incident:short1
+TCK-10617,I am unabe to connect to the remote access from home. Please fix asap.,network_vpn,P3,network_vpn:1
+TCK-10618,"Hi, I'm in the Building B office. Can I get Tableau installed for a project. Sometime this week is fine. Thanks in advance. Priya",software_install,P4,software_install:9
+TCK-10619,i need visio installed on my laptop. the new interns need the same thing.,software_install,P3,software_install:0
+TCK-10620,mailbox full!!,email,P3,email:short2
+TCK-10621,i need a license for adobe acrobat pro. whenever you get a chance.,software_install,P4,software_install:5
+TCK-10622,chrome extensions are blocked and could i get one for work.,software_install,P4,software_install:10
+TCK-10623,cant log in asap,account_access,P3,account_access:short3
+TCK-10624,mailbox full,email,P3,email:short2
+TCK-10625,helpdesk - i'm on my work laptop. websites wont load but i'm connected to the network. i rebooted twice. it's pretty annoying. thx taylor,network_vpn,P3,network_vpn:7
+TCK-10626,"Hey team, I'm in the Building B office. Windows says my password is incorrect but I know it's right. I unplugged everything and plugged it back in. Our department can't use it either. It happens a couple times a day. Thank you Taylor",account_access,P3,account_access:8
+TCK-10627,"hello, it was fine yesterday. my mailbox is full and i am unable to send. i rebooted twice. appreciate it. alex (ap)",email,P3,email:2
+TCK-10628,need password reest,account_access,P3,account_access:short6
+TCK-10629,Emails to billing@example.com are bouncing back. The whole accounting team is seeing this. URGENT.,email,P2,email:3
+TCK-10630,locked out,account_access,P3,account_access:short1
+TCK-10631,maiblox full,email,P2,email:short2
+TCK-10632,email bouncing,email,P2,email:short3
+TCK-10633,"Goood morning, Not sure if this is the right place to ask. I'm not receiving any emails since this morning. I unplugged everything and plugged it back in. It's company wide. Sometime this week is fine. thx Marcus",email,P4,email:1
+TCK-10634,Self service password reset says my security answers are wrong.,account_access,P3,account_access:11
+TCK-10635,attachments over 10mb won't send. several people in sles noticed it too. it happens a couple times a day.,email,P3,email:10
+TCK-10636,self service password reset says my security answers are wrong.,account_access,P3,account_access:11
+TCK-10637,I'm locked out of my email account after the password change. The entire office is affected. It happens a couple times a day.,account_access,P2,account_access:9
+TCK-10638,I forgot my password and cannot log in. It's company wide. It's slowing me down.,account_access,P2,account_access:0
+TCK-10639,printer jammed urgent,printer,P3,printer:short0
+TCK-10640,no internet,network_vpn,P3,network_vpn:short2
+TCK-10641,"Hi IT, I'm in the Building B office. The label MFP in shipping prints blank labels. I cleared my cache and it didn't help. It's just me as far as I know. URGENT. thx Dana",printer,P3,printer:9
+TCK-10642,"Good morning, This started after the update last night. My account is locked out after too many attempts. I rebooted twice. It's slowing me down. Thank you Sam - Marketing",account_access,P3,account_access:1
+TCK-10643,can you install python and vs code for me. just a question really.,software_install,P4,software_install:1
+TCK-10644,I am unble to connect to the VPN from home. It's just me as far as I know. It happens a couple times a day.,network_vpn,P3,network_vpn:1
+TCK-10645,need adobe pro urgent,software_install,P3,software_install:short4
+TCK-10646,no internet,network_vpn,P3,network_vpn:short2
+TCK-10647,cant log in urgent,account_access,P3,account_access:short3
+TCK-10648,emails to billing@example.com are bouncing back. it's pretty annoying.,email,P3,email:3
+TCK-10649,locked out,account_access,P3,account_access:short1
+TCK-10650,"hi, this started after the update last night. emails to billing@example.com are bouncing back. i rebooted twice. it's just me as far as i know. sometime this week is fine. appreciate it. taylor",email,P4,email:3
+TCK-10651,install python pls,software_install,P3,software_install:short1
+TCK-10652,wod freezes every time i try to save. it's juust me as far as i know. it happens a couple tmes a day.,software_install,P3,software_install:11
+TCK-10653,"Hello, I'm working from home today. All my files have a weird extension and there's a ransom note. I haven't heard of anyone else having it. Nothing works. Appreciate it. Chris R.",security_incident,P1,security_incident:8
+TCK-10654,GlobalProtect is stuck on connecting. It happnes a couple times a day.,network_vpn,P3,network_vpn:5
+TCK-10655,I got an email saying my password expires today with a link to keep it. My coworkers seem fine.,security_incident,P2,security_incident:11
+TCK-10656,"hello, this started after the update last night. can you set up an out of office auto reply for me. the new interns need the same thing. it's pretty annoying. appreciate it. taylor",email,P3,email:7
+TCK-10657,"Hey team, This started after the update last night. The screen on my computer is flickering. I cleared my cache and it didn't help. I can work around it for now. Thanks in advance. Alex (AP)",hardware,P3,hardware:1
+TCK-10658,laptop wont turn on,software_install,P3,hardware:short0
+TCK-10659,mailbox full!!,email,P3,email:short2
+TCK-10660,there's a popup saying my computer is infected and to call a number. nobody in the building can use it. we are losing sales.,security_incident,P1,security_incident:2
+TCK-10661,Requesting access to the shared finance drive.,account_access,P4,account_access:5
+TCK-10662,monitor not working,hardware,P3,hardware:short1
+TCK-10663,"Hey team, Not sure if this is the right place to ask. The screen on my laptop is flickering. I tried logging out and back in. It happens a couple times a day. Appreciate it. Chris R.",hardware,P4,hardware:1
+TCK-10664,Can you add me to the marketing group so I can see their folders.,account_access,P4,account_access:10
+TCK-10665,Could I get a distribution list created for the events team.,email,P4,email:11
+TCK-10666,locked out,account_access,P3,account_access:short1
+TCK-10667,need visio,software_install,P3,software_install:short0
+TCK-10668,websites will not load but i'm connected to the network. the whole accounting team is seeing this. i can work around it for now.,network_vpn,P3,network_vpn:7
+TCK-10669,i'm locked out of my email account after the password change. i haven't heard of anyone else having it.,account_access,P3,account_access:9
+TCK-10670,Adobe Reader aks for an admin password to update. URGENT.,software_install,P3,software_install:4
+TCK-10671,i spilled coffee on my keyboard.,hardware,P3,hardware:6
+TCK-10672,coudl i get a distribution list created for the events team.,email,P3,email:11
+TCK-10673,"good morning, it was fine yesterday. my print jobs are stuck in the queue. i already restarted. the entire office is affected. please fix asap. thanks! dana",printer,P1,printer:1
+TCK-10674,"Hello, I'm on my work laptop. The printer is out of toner. I rebooted twice. My coworkers seem fine. It's pretty annoying. Thank you J.",printer,P3,printer:5
+TCK-10675,account locked again urgent,account_access,P3,account_access:short5
+TCK-10676,outlook not working,email,P3,email:short1
+TCK-10677,"hi, i'm in the building b office. windows says my passwrd is incorret but i know it's right. i already restarted. thanks! marcus",account_access,P3,account_access:8
+TCK-10678,Windows says my password is incorrect but I know it's right. All users on the 3rd floor are down.,account_access,P2,account_access:8
+TCK-10679,"i got a weird email asking me to verify my account, it looks like phishing. it's pretty annoying.",security_incident,P2,security_incident:0
+TCK-10680,"Hi IT, I'm in the Building B office. Could I get access to the shared finance drive. The new interns need the same thing. Thanks! Sam - Marketing",account_access,P4,account_access:5
+TCK-10681,My password expired and the reset page gives an error. I haven't heard of anyone else having it. URGENT.,account_access,P3,account_access:2
+TCK-10682,phishing email urgent,security_incident,P2,security_incident:short0
+TCK-10683,The PC fan is super loud and it gets very hot. It's slowing me down.,hardware,P3,hardware:8
+TCK-10684,install python pls urgent,network_vpn,P3,software_install:short1
+TCK-10685,printer offline,printer,P3,printer:short1
+TCK-10686,Chrome extensions are blocked and I need one for work. Not urgent.,software_install,P4,software_install:10
+TCK-10687,remote desktop to my office pc times out over the vpn. my coworkers seem fine.,network_vpn,P4,network_vpn:10
+TCK-10688,possible phishing,security_incident,P2,security_incident:short4
+TCK-10689,"hi it, i'm working from hoe today. self service password reset says my security ansewrs are wrong. i cleared my cache and it didn't help. it happens a couple times a day. thx marcus",account_access,P4,account_access:11
+TCK-10690,"Good morning, I'm on my work laptop. My laptop screen wetn black after installing updates. I tried loging out and back in. I have a deadline at 3pm. Appreciate it. Aleex (AP)",hardware,P3,hardware:12
+TCK-10691,need visio,software_install,P3,software_install:short0
+TCK-10692,"hi it, it was fine yesterday. i got a new mobile and need to move my authenticator app. our whole team will need it. thank you j.",account_access,P4,account_access:4
+TCK-10693,account locked again,account_access,P3,account_access:short5
+TCK-10694,"hey team, not sure if this is the right place to ask. my account sent emails to all my contacts that i didn't write. urgent. thx marcus",security_incident,P2,security_incident:4
+TCK-10695,I spiilled cofee on my keyboard. Everyone at the Riverside branch has this.,hardware,P2,hardware:6
+TCK-10696,printer offline,printer,P3,printer:short1
+TCK-10697,The guest wifi password doesn't work for our visitor. I haven't heard of anyone else having it.,network_vpn,P3,network_vpn:9
+TCK-10698,The MFA code isn't coming to my mobile anymore. I can work around it for now.,account_access,P3,account_access:3
+TCK-10699,mailbox full,email,P3,email:short2
+TCK-10700,print queue stuck,printer,P3,printer:short4
+TCK-10701,The screen on my laptop is flickering.,account_access,P3,hardware:1
+TCK-10702,"Hello, I'm working from home today. Word freezes every time I try to save. I cleared my cache and it didn't help. The entire office is affected. Thanks! Priya",software_install,P2,software_install:11
+TCK-10703,the mfa code isn't coming to my phone anymore. several people in sales noticed it too. this is blocking payroll today.,account_access,P2,account_access:3
+TCK-10704,Zoom says the version is too old and won't let me join. The whole accounting team is seeing this.,software_install,P3,software_install:7
+TCK-10705,mfa not working,account_access,P3,account_access:short4
+TCK-10706,"Hi IT, Not sure if this is the right place to ask. I'm not receiving any emails since this morning. I unplugged everything and plugged it back in. It happens a couple times a day. thx Sam - Marketing",email,P3,email:1
+TCK-10707,"hello, it was fine yesterday. i got an email saying my password expires today with a link to keep it. it's pretty annoying. thanks! sam - marketing",security_incident,P2,security_incident:11
+TCK-10708,"hi, not sure if this is the right place to ask. the printer on the 2nd floor is jammed. i already restarted. i can't work at all. thx j.",printer,P3,printer:0
+TCK-10709,password exppired,account_access,P3,account_access:short2
+TCK-10710,Chrome extensions are blocked and I'd lkie one for work. Sometime this week is fine.,software_install,P4,software_install:10
+TCK-10711,i am unaable to scan to email from the copier.,printer,P3,printer:4
+TCK-10712,"Teams won't install, it fails with error 1603. All users on the 3rd floor are down. It happens a couple times a day.",software_install,P2,software_install:2
+TCK-10713,"Good morning, This started after the update last night. My account sent emails to all my contacts that I didn't write. My coworkers seem fine. This is blocking payroll today. Thank you Chris R.",security_incident,P2,security_incident:4
+TCK-10714,the wifi in conference room b keeps dropping. our department can't use it either.,network_vpn,P3,network_vpn:2
+TCK-10715,Double sided printing quit working. Our department can't use it either. We are losing sales.,printer,P2,printer:8
+TCK-10716,"Hello, Not sure if this is the right place to ask. I am unable to reach the file share, it says network path not found. I unplugged everything and plugged it back in. I can't work at all. Thanks! Taylor",network_vpn,P3,network_vpn:4
+TCK-10717,"Hi IT, I'm in the Building B office. My account is locked out after too many attempts. I tried logging out and back in. I can work around it for now. Thanks! Alex (AP)",account_access,P3,account_access:1
+TCK-10718,Helpdesk - I'm on my work laptop. My print jobs are stuck in the queue. I cleared my cache and it didn't help. I haven't heard of anyone else having it. Thanks in advance. Priya,printer,P3,printer:1
+TCK-10719,I cant print to the office printer when I'm on the VPN at home. This is blocking payroll today.,network_vpn,P2,network_vpn:11
+TCK-10720,excel crashing,software_install,P3,software_install:short2
+TCK-10721,prints come out with streaks and fadeed lines. i can work around it for now.,printer,P3,printer:3
+TCK-10722,chrome extensions are blocked and could i get one for work.,software_install,P4,software_install:10
+TCK-10723,"Hello, It was fine yesterday. The wifi in coference room B keeps dropping. I already restarted. My coworkers seem fine. I have a deadline at 3pm. Thank you Chris R.",network_vpn,P3,network_vpn:2
+TCK-10724,websites won't load but i'm connceted to the network.,network_vpn,P4,network_vpn:7
+TCK-10725,netwoork slow!!,network_vpn,P3,network_vpn:short5
+TCK-10726,Internet is really slow today. It happens a couple times a day.,network_vpn,P3,network_vpn:3
+TCK-10727,outlook not working,email,P3,email:short1
+TCK-10728,My laptop battery dies in under an hour. All users on the 3rd floor are down. It's slowing me down.,hardware,P2,hardware:4
+TCK-10729,need password reset urgent,account_access,P3,account_access:short6
+TCK-10730,email on my phone quit syncing. 3 of us in hr are affected. please fix asap.,email,P2,email:8
+TCK-10731,account locked again,account_access,P3,account_access:short5
+TCK-10732,the machine fan is super loud and it gets really hot. everyone at the riveside branch has this.,hardware,P2,hardware:8
+TCK-10733,My remote access keeps on disconnecting every few minutes. It's just me as far as I know. I can't work at all.,network_vpn,P3,network_vpn:0
+TCK-10734,Chrome extensions are blocked and I'd like one for work.,software_install,P3,software_install:10
+TCK-10735,"hi it, this started after the update last night. my account is locked out aftr too many attempts. i already restarted. i can woork around it for now. thanks in advance. dana",account_access,P3,account_access:1
+TCK-10736,I need Visio installed on my notebook.,software_install,P4,software_install:0
+TCK-10737,dock not woring,hardware,P3,hardware:short4
+TCK-10738,prints come out with streaks and faded lines. 3 of us in hr are affected. it's pretty annoying.,printer,P3,printer:3
+TCK-10739,I need a license for Adobe Acrobat Pro.,software_install,P4,software_install:5
+TCK-10740,the docking sttation stopped charging my laptop. a few people on my team have the same problem. i can work arround it for now.,hardware,P3,hardware:5
+TCK-10741,Can you instal Python and VS Code for me. Sometime this week is fine.,software_install,P4,software_install:1
+TCK-10742,install python pls,software_install,P3,software_install:short1
+TCK-10743,"I got a weird email asking me to verify my account, it looks like phishing. It's just me as far as I know.",security_incident,P2,security_incident:0
+TCK-10744,possible phishing,security_incident,P2,security_incident:short4
+TCK-10745,"hi it, i'm on my work laptop. globalprotect is stuck on connecting. i rebooted twice. it's just me as far as i know. please fix asap. thx macus",network_vpn,P3,network_vpn:5
+TCK-10746,We have a new hire starting Monday who needs an account set up.,account_access,P4,account_access:6
+TCK-10747,self service password reset says my security answers are wrong. it's company wide. we have a client demo in an hour.,account_access,P1,account_access:11
+TCK-10748,"Hello, I'm working from home today. I'm not receiving any emails since this morning. I rebooted twice. This is blocking payroll today. thx Taylor",email,P3,email:1
+TCK-10749,printer out of toner!!,printer,P3,printer:short3
+TCK-10750,laptop overheating,hardware,P3,hardware:short3
+TCK-10751,"I got a weird email asking me to verify my account, it looks like phishing. It's slowing me down.",security_incident,P2,security_incident:0
+TCK-10752,Zoom says the version is too old and won't let me join. A few people on my team have the same problem.,software_install,P3,software_install:7
+TCK-10753,Self service password reset says my security answers are wrong. I have a deadline at 3pm.,account_access,P4,account_access:11
+TCK-10754,I'd like access to the shared fnance drive. Whenever you get a chance.,account_access,P4,account_access:5
+TCK-10755,install python pls,software_install,P3,software_install:short1
+TCK-10756,"Hi IT, I'm working from home today. I cannot print to the office copier when I'm on the vpn at home. I tried logging out and back in. 3 of us in HR are affected. It's slowing me down. Thank you Alex (AP)",network_vpn,P3,network_vpn:11
+TCK-10757,"hey team, not sure if this is the right place to ask. a screen says our files are encrypted and we need to pay bitcoin. urgent. thanks! sam - marketing",security_incident,P1,security_incident:9
+TCK-10758,I got an email saying my password expires today with a link to keep it. It's slowing me down.,security_incident,P2,security_incident:11
+TCK-10759,My email app seacrh doesn't finnd anything older than a week.,email,P3,email:6
+TCK-10760,cant print,printer,P3,printer:short2
+TCK-10761,teams install failed,software_install,P3,software_install:short3
+TCK-10762,my account sent emails to all my contacts that i didn't write. our departtment can't use it either. i have a deadline at 3pm.,security_incident,P2,security_incident:4
+TCK-10763,can you install python and vs code for me.,software_install,P4,software_install:1
+TCK-10764,I spilled coffee on my keyboard. Please fix asap.,hardware,P3,hardware:6
+TCK-10765,The accounting app won't open after the update.,software_install,P3,software_install:6
+TCK-10766,The ethernet port at my desk doesn't work. I haven't heard of anyone else having it. It's slowing me down.,network_vpn,P3,network_vpn:6
+TCK-10767,websites wont load but i'm connected to the network. several people in sales noticed it too. whenever you get a chance.,network_vpn,P4,network_vpn:7
+TCK-10768,"Hi IT, I'm in the Building B office. The MFA code isn't coming to my mobile anymore. I rebooted twice. I have a deadline at 3pm. Thanks in advance. Marcus",account_access,P3,account_access:3
+TCK-10769,i can't connect to the vpn from home. we are losing sales.,network_vpn,P3,network_vpn:1
+TCK-10770,teams install failed,software_install,P3,software_install:short3
+TCK-10771,my email password works on the website but not in the the mail app app. this is blocking payroll today.,email,P3,email:12
+TCK-10772,"I am unable to reach the S: drive, it says newtork path not found. It happpens a couple times a day.",network_vpn,P3,network_vpn:4
+TCK-10773,Adobe Reader asks for an admin passsword to update. I haven't heard of anyone else having it. It happens a couple times a day.,software_install,P3,software_install:4
+TCK-10774,"Hello, It was fine yesterday. Remote desktop to my office PC times out over the VPN. I already restarted. I can work around it for now. thx J.",network_vpn,P3,network_vpn:10
+TCK-10775,network solw asap,network_vpn,P3,network_vpn:short5
+TCK-10776,"hello, i'm working from home today. the mfa code isn't coming to my mobile anymore. i already restarted. thanks! priya",account_access,P3,account_access:3
+TCK-10777,email on my mobile stopped syncing. the entire office is affected. i have a deadline at 3pm.,email,P1,email:8
+TCK-10778,"Hey team, It was fine yesterday. I'm locked out of my email account after the password change. I unplugged everything and plugged it back in. 3 of us in HR are affected. Whenever you get a chance. thx Chris R.",account_access,P4,account_access:9
+TCK-10779,Can I get vpn access set up for working from home. Not urgent.,network_vpn,P4,network_vpn:8
+TCK-10780,the screen on my laptop is flickering. it's company wide.,hardware,P2,hardware:1
+TCK-10781,"Hello, I'm in the Building B office. The keyboard is missing keys and some don't type. I cleared my cache and it didn't help. We have a client demo in an hour. Thanks in advance. Priya",hardware,P3,hardware:3
+TCK-10782,"good morning, this started after the update last night. my email app keeps asking for my password. i tried logging out and back in. a few people on my team have the same problem. thank you j.",hardware,P3,email:0
+TCK-10783,the laptop fan is super loud and it gets verry hot. a few people on my team have the same problem. i can work arround it for now.,hardware,P3,hardware:8
+TCK-10784,I can't print to the office printer when I'm on the VPN at home. Sometime this weeek is fine.,network_vpn,P4,network_vpn:11
+TCK-10785,prints coome out with streaks and faded lines. it's prretty annoying.,printer,P3,printer:3
+TCK-10786,"Hi, It was fine yesterday. Someone called pretending to be IT and asked for my MFA code. My coworkers seem fine. Thanks! Marcus",security_incident,P2,security_incident:5
+TCK-10787,Helpdesk - I'm in the Building B office. Can you install Python and VS Code for me. Appreciate it. Alex (AP),software_install,P4,software_install:1
+TCK-10788,vpn disconnecting,network_vpn,P3,network_vpn:short4
+TCK-10789,I forgot my password and cant sign in. It's pretty annoying.,account_access,P3,account_access:0
+TCK-10790,"hello, this started after the update last night. the label copier in shipping prints blank labels. i unplugged everything and plugged it back in. thank you sam - marketing",printer,P3,printer:9
+TCK-10791,we have a new hire starting monday who needds an account set up. a few peope on my team need this too.,account_access,P4,account_access:6
+TCK-10792,my mailbox is full and i am unable to send. 3 of us in hr are affected. nothing works.,email,P2,email:2
+TCK-10793,Zoom says the version is too old and will not let me join.,software_install,P3,software_install:7
+TCK-10794,suspicious login alert,security_incident,P2,security_incident:short3
+TCK-10795,printer jammmed urgent,printer,P3,printer:short0
+TCK-10796,"Hello, This started after the update last night. My password expired and the reset page gives an error. I already restarted. The whole accounting team is seeing this. I can work around it for now. thx Taylor",account_access,P3,account_access:2
+TCK-10797,My mouse is not working even with new batteries. Just a question really.,hardware,P4,hardware:7
+TCK-10798,wifi keeps dropping,network_vpn,P3,network_vpn:short3
+TCK-10799,Can you set up an out of office auto reply for me. Our whole team will need it.,email,P4,email:7
+TCK-10800,"Hello, I'm in the Building B office. The keyboard is missing keys and some don't type. I already restarted. thx Marcus",hardware,P3,hardware:3
+TCK-10801,the wifi in conference room b keeps on dropping.,network_vpn,P4,network_vpn:2
+TCK-10802,My vpn keeps on disconnecting every few minutes. It happens a couple times a day.,network_vpn,P3,network_vpn:0
+TCK-10803,My calendar invites aren't showing up for other people. 3 of us in HR are affected. We are losing sales.,email,P2,email:5
+TCK-10804,need adobe pro,software_install,P3,software_install:short4
+TCK-10805,possiblle phishing asap,security_incident,P2,security_incident:short4
+TCK-10806,Double sided printing stopped working. Nothing works.,printer,P3,printer:8
+TCK-10807,need visio,software_install,P3,software_install:short0
+TCK-10808,The MFP says offline even though it's on. The whole accounting team is seeing this. This is blocking payroll today.,printer,P2,printer:2
+TCK-10809,Helpdesk - I'm in the Building B office. I cannot connect to the VPN from home. I tried logging out and back in. A few people on my team have the same problem. Thanks in advance. Alex (AP),network_vpn,P3,network_vpn:1
+TCK-10810,"hi it, i'm on my work laptop. software center shows the install as failed. i tried logging out and back in. 3 of us in hr are affected. thanks! taylor",software_install,P3,software_install:8
+TCK-10811,I can't log in to the mail app since my password reset tis morning. Nothing works.,account_access,P3,account_access:12
+TCK-10812,"i cant reach the network share, it says network path not found. nobody in the building can use it. we are losing sales.",network_vpn,P1,network_vpn:4
+TCK-10813,Helpdesk - It was fine yesterday. Outlook search does not find anything older than a week. I already restarted. Whenever you get a chance. thx Taylor,email,P4,email:6
+TCK-10814,outlook search doesn't find anything older than a week. a few people on my team have the same problem. i can work around it for now.,email,P3,email:6
+TCK-10815,Helpdesk - This started after the update last night. Internet is really slow today. I tried logging out and back in. Just a question really. Thanks! Sam - Marketing,network_vpn,P4,network_vpn:3
+TCK-10816,I can't print to the office printer when I'm on the VPN at home. I haven't heard of anyone else having it. It's pretty annoying.,network_vpn,P3,network_vpn:11
+TCK-10817,vpn disconnecting,network_vpn,P3,network_vpn:short4
+TCK-10818,my account is locked out after too many attempts. we are losing sales.,account_access,P3,account_access:1
+TCK-10819,self service password reset says my security answers are wrong. 3 of us in hr are affected.,account_access,P4,account_access:11
+TCK-10820,no internet urgent,network_vpn,P3,network_vpn:short2
+TCK-10821,not getting emails,email,P3,email:short0
+TCK-10822,"hi, it was fine yesterday. emails to billing@example.com are bouncing back. i unplugged everything and plugged it back in. thx sam - marketing",email,P3,email:3
+TCK-10823,Someone called pretending to be IT and asked for my MFA code. I haven't heard of anyone else having it. I can work around it for now.,security_incident,P2,security_incident:5
+TCK-10824,"Hi IT, Not sure if this is the right place to ask. Windows says my password is incorrect but I know it's right. I rebooted twice. 3 of us in HR are affected. Thanks in advance. J.",account_access,P3,account_access:8
+TCK-10825,"Teams won't install, it fails with error 1603. I can work aroud it for now.",software_install,P3,software_install:2
+TCK-10826,windows says my password is incorerct but i know it's right. the whole accounting team is seeing this. it happens a couple times a day.,account_access,P3,account_access:8
+TCK-10827,account locked again,account_access,P3,account_access:short5
+TCK-10828,My machine screen went black after installing updates. My coworkers seem fine. It happens a couple times a day.,hardware,P3,hardware:12
+TCK-10829,"hi it, not sure if thsi is the right place to ask. remote desktop to my office pc times out over the vpn. i unplugged everything and plugged it back in. my coworkers seem fine. it's slowing me down. thanks in advance. dana",network_vpn,P2,network_vpn:10
+TCK-10830,GlobalProtect is stuck on connecting. The whole accounting team is seeing this.,network_vpn,P3,network_vpn:5
+TCK-10831,"good morning, i'm working from home today. all my files have a weird extension and there's a ransom note. several people in sales noticed it too. this is blocking payroll today. thx j.",security_incident,P1,security_incident:8
+TCK-10832,printer out of toner urgent,printer,P3,printer:short3
+TCK-10833,Helpdesk - This started after the update last night. The screen on my laptop is flickering. I unplugged everything and plugged it back in. Several people in sales ntoiced it too. We are losing sales. Thanks in advance. J.,hardware,P2,hardware:1
+TCK-10834,Email on my phone quit syncing. I haven't heard of anyone else having it.,email,P4,email:8
+TCK-10835,"hello, i'm on my work laptop. the screen on my pc is flickering. i cleeared my cache and it didn't help. i haven't heard of anyone else having it. i can't work at all. thanks! taylor",hardware,P3,hardware:1
+TCK-10836,Helpdesk - This started after the update last night. Outlook search doesnt find anything older than a week. I cleared my cache and it didn't help. Our department can't use it either. I can work around it for now. Appreciate it. Alex (AP),email,P3,email:6
+TCK-10837,excel keeps on crashing when i open large files. i haven't heard of anyone else having it. nothing works.,software_install,P3,software_install:3
+TCK-10838,i forgot my password and cant get in. urgent.,account_access,P3,account_access:0
+TCK-10839,the machine fan is super loud and it gets super hot. the whole accounting team is seeing this. nothing works.,hardware,P2,hardware:8
+TCK-10840,printer out of toner!!,printer,P3,printer:short3
+TCK-10841,laptop overheating urgent,hardware,P3,hardware:short3
+TCK-10842,vpn down,network_vpn,P3,network_vpn:short0
+TCK-10843,vpn dwn,network_vpn,P3,network_vpn:short0
+TCK-10844,I'm not receiving any emails since this morning. It happens a couple times a day.,email,P3,email:1
+TCK-10845,"teams won't install, it fails with error 1603. i can work around it for now.",software_install,P3,software_install:2
+TCK-10846,Software center shows the install as failed. The whole accounting team is seeing this.,software_install,P4,software_install:8
+TCK-10847,I spilled coffee on my keyboard. I can work around it for now.,hardware,P3,hardware:6
+TCK-10848,"Hello, It was fine yesterday. The MFP is out of toner. I tried logging out and back in. We are losing sales. Thanks! J.",printer,P3,printer:5
+TCK-10849,I need a distribution list created for the events team. Whenever you get a chance.,email,P4,email:11
+TCK-10850,pw reset pls urgent,account_access,P3,account_access:short0
+TCK-10851,I got an email saying my password expires today with a link to keep it. It's just me as far as I know. It's slowing me down.,security_incident,P2,security_incident:11
+TCK-10852,"hey team, i'm working from home today. can you set up an out of office auto reply for me. thank you priya",email,P4,email:7
+TCK-10853,printer jammed!!,printer,P3,printer:short0
+TCK-10854,Antivirus quarantined something called trojan on my computer. Nothing works.,security_incident,P2,security_incident:7
+TCK-10855,printer offline,printer,P3,printer:short1
+TCK-10856,virus popup,security_incident,P2,security_incident:short2
+TCK-10857,"Good morning, I'm in the Building B office. Websites wont load but I'm connected to the network. I rebooted twice. Thanks! Chris R.",network_vpn,P4,network_vpn:7
+TCK-10858,"hey team, it was fine yesterday. i'm locked out of my email account after the password change. i rebooted twice. it's slowing me down. thx taylor",account_access,P3,account_access:9
+TCK-10859,i'd like access to the shared finance drive. a few people on my team need this too. i can work around it for now.,account_access,P3,account_access:5
+TCK-10860,printer jammeed,printer,P3,printer:short0
+TCK-10861,The MFA code is not coming to my cell anymore. Nobody in the building can use it. No rush.,account_access,P4,account_access:3
+TCK-10862,the laptop wifi card isn't showing up in device manager. it's just me as far as i know. i can't work at all.,hardware,P3,hardware:11
+TCK-10863,The guest wifi password doesn't work for our visitor. My coworkers seem fine.,network_vpn,P3,network_vpn:9
+TCK-10864,Helpdesk - I'm working from home today. I can't connect to the VPN from home. I already restarted. Appreciate it. Dana,network_vpn,P3,network_vpn:1
+TCK-10865,The label MFP in shipping prints blank labels. Our department can't use it either. Nothing works.,printer,P2,printer:9
+TCK-10866,helpdesk - this started after the update last night. internet is very slow today. i tried logging out and back in. we are losing sales. appreciate it. chris r.,network_vpn,P3,network_vpn:3
+TCK-10867,password expired,account_access,P3,account_access:short2
+TCK-10868,"Hi IT, I'm working from home today. The copier says offline even though it's on. I tried logging out and back in. I can't work at all. Appreciate it. Taylor",printer,P3,printer:2
+TCK-10869,teams install failed!!,software_install,P3,software_install:short3
+TCK-10870,email on my phone stopped syncing.,email,P3,email:8
+TCK-10871,"Hi, This started after the update last night. Websites won't load but I'm connected to the network. I rebooted twice. 3 of us in HR are affected. Thanks in advance. J.",network_vpn,P3,network_vpn:7
+TCK-10872,"Hello, Not sure if this is the right place to ask. My calendar invites aren't showing up for other people. I triied logging out and back in. My coworkers seem fine. I have a deadline at 3pm. Thanks in advance. Alex (AP)",email,P3,email:5
+TCK-10873,Self service password reset says my security answers are wrong. It's company wide. It happens a couple times a day.,account_access,P3,account_access:11
+TCK-10874,network slow,network_vpn,P3,network_vpn:short5
+TCK-10875,"Hello, I'm on my work laptop. I'm not receiving any emails since this morning. I unplugged everything and plugged it back in. All users on the 3rd floor are down. I can wok around it for now. thx Dana",email,P2,email:1
+TCK-10876,pw reset pls urgent,account_access,P3,account_access:short0
+TCK-10877,"I found a USB stick in the parking lot, should I plug it in. It happens a couple times a day.",security_incident,P2,security_incident:6
+TCK-10878,My mailbox is full and I canot send. My coowrkers seem fine. URGENT.,email,P3,email:2
+TCK-10879,the ethernet poort at my desk doesnt work. it's slowing me down.,printer,P3,network_vpn:6
+TCK-10880,can i get vpn access set up for working from home. i can wokr around it for now.,network_vpn,P3,network_vpn:8
+TCK-10881,print queue stuck,printer,P3,printer:short4
+TCK-10882,"Hi IT, I'm in the Building B office. I can't reach the shared drive, it says network path not found. I rebooted twice. We are losing sales. thx Chris R.",network_vpn,P3,network_vpn:4
+TCK-10883,Attachments over 10MB won't send. A few people on my team have the same problem. I can't work at all.,email,P2,email:10
+TCK-10884,The guest wfii password does not work for our visitor. All users on the 3rd floor are down. Nothing works.,network_vpn,P1,network_vpn:9
+TCK-10885,Helpdesk - I'm in the Building B office. The SSO page just loops back to the sign in screen. I cleared my cache and it didn't help. Please fix asap. thx Dana,account_access,P3,account_access:7
+TCK-10886,I forgot my password and cannot log in. It's slowing me down.,account_access,P3,account_access:0
+TCK-10887,Can you add me to the marketing group so I can see their folders. It happens a couple times a day.,account_access,P3,account_access:10
+TCK-10888,the badge release copier won't read my card. several people in sales noticed it too. it happens a couple times a day.,printer,P3,printer:7
+TCK-10889,Attachments over 10MB wont send. Please fix asap.,email,P3,email:10
+TCK-10890,Helpdesk - I'm in the Building B office. Can you add me to the marketing group so I can see their folders. thx Priya,account_access,P4,account_access:10
+TCK-10891,monitor not working,hardware,P3,hardware:short1
+TCK-10892,"I accidentally deleted a folder in Outlook, can it be restored. I can work around it for now.",email,P3,email:9
+TCK-10893,can you add the new color printer to my machine.,printer,P3,printer:6
+TCK-10894,"hi, i'm working from home today. the computer wifi card isn't showing up in device manager. i tried logging out and back in. my coworkers seem fine. i can work around it for now. thanks in advance. marcus",hardware,P4,hardware:11
+TCK-10895,"hi it, it was fine yesterday. my account is locked out after too many attempts. i tried logging out and back in. it's pretty annoying. thx taylor",account_access,P3,account_access:1
+TCK-10896,Attachments over 10MB will not send. My coworkers seem fine. We are losing sales.,email,P3,email:10
+TCK-10897,"hi it, it was fine yesterday. the printer driver wont install on my laptop. i already restarted. i haven't heard of anyone else having it. this is blocking payroll today. appreciate it. taylor",printer,P3,printer:10
+TCK-10898,"Hi IT, I'm on my work laptop. Websites will not load but I'm connected to the network. I unplugged everything and plugged it back in. It happens a couple times a day. thx Taylor",network_vpn,P3,network_vpn:7
+TCK-10899,My password expired and the reset page gives an error. Nobody in the buildinng can use it. I can't work at all.,account_access,P1,account_access:2
+TCK-10900,Websites won't load but I'm conncted to the network. I can work around it for now.,network_vpn,P3,network_vpn:7
+TCK-10901,The mail app is constantly asking for my password. I can work around it for now.,email,P3,email:0
+TCK-10902,can you set up an out of office auto reply for me. just a question really.,email,P4,email:7
+TCK-10903,need password reset asap,account_access,P2,account_access:short6
+TCK-10904,Internet is super slow today. I haven't heard of anyone else having it.,network_vpn,P3,network_vpn:3
+TCK-10905,"Hi IT, Not sure if this is the right place to ask. Can you install Python and VS Code for me. It happens a couple times a day. thx J.",software_install,P3,software_install:1
+TCK-10906,internet is extremely slow today. the whole accounting team is seeing this.,network_vpn,P4,network_vpn:3
+TCK-10907,pw reset pls,account_access,P4,account_access:short0
+TCK-10908,"hey team, this started after the update last night. i need a license for adobe acrobat pro. just a question really. appreciate it. priya",software_install,P4,software_install:5
+TCK-10909,Adobe Reader asks for an admin password to update. Whenever you get a chance.,software_install,P4,software_install:4
+TCK-10910,i need the remote access client installed on my new laptop.,software_install,P4,software_install:12
+TCK-10911,i got a new phone and need to move my authenticator app.,account_access,P4,account_access:4
+TCK-10912,I got a new phone and need to move my authenticator app. No rush.,account_access,P4,account_access:4
+TCK-10913,cant log in,account_access,P3,account_access:short3
+TCK-10914,need password reset,account_access,P3,account_access:short6
+TCK-10915,dock not working urgent,hardware,P3,hardware:short4
+TCK-10916,internet is super slow today. my coworkers seem fine. it's slowing me down.,network_vpn,P3,network_vpn:3
+TCK-10917,i am unable to connect to the vpn from home. it's slowing me down.,network_vpn,P3,network_vpn:1
+TCK-10918,The laptop wifi card isnt showing up in device manager. Nobody in the building can use it.,hardware,P4,hardware:11
+TCK-10919,Zoom says the version is too old and won't let me join.,software_install,P3,software_install:7
+TCK-10920,excel crashing,software_install,P3,software_install:short2
+TCK-10921,i'm not receiving any emails since this morning. it happens a couple times a day.,email,P3,email:1
+TCK-10922,Email on my cell stopped syncing. A few people on my team have the same problem.,email,P3,email:8
+TCK-10923,ned visio,software_install,P3,software_install:short0
+TCK-10924,laptop wont turn on urgent,hardware,P3,hardware:short0
+TCK-10925,"Hi, I'm working from home today. I need access to the shared finance drive. A few people on my team need this too. Whenveer you get a chance. Thanks! Chrris R.",account_access,P4,account_access:5
+TCK-10926,email on my phone stopped syncing.,email,P3,email:8
+TCK-10927,printer jammed,printer,P3,printer:short0
+TCK-10928,I need a license for Adobe Acrobat Pro. Whenever you get a chance.,software_install,P4,software_install:5
+TCK-10929,My second display isnt detected. URGENT.,hardware,P3,hardware:2
+TCK-10930,"good morning, i'm on my work laptop. i can't scan to eamil from the copier. i already restarted. it happesn a couple times a day. thanks! chris r.",printer,P3,printer:4
+TCK-10931,Can I get VPN access set up for working from home. It's slowing me down.,network_vpn,P3,network_vpn:8
+TCK-10932,suspicious login alert,security_incident,P2,security_incident:short3
+TCK-10933,outlook not working!!,email,P2,email:short1
+TCK-10934,my mailbox is full and i can't send. it's just me as far as i know. it's slowing me down.,email,P3,email:2
+TCK-10935,"Hi, Not sure if this is the right place to ask. Can you set up an out of office auto reply for me. The new interns need the same thing. Not urgent. Thanks in advance. Priya",email,P4,email:7
+TCK-10936,"good morning, this started after the update last night. the keyboard is missing keys and some don't type. i tried logging out and back in. please fix asap. appreciate it. taylor",hardware,P3,hardware:3
+TCK-10937,cant print,printer,P3,printer:short2
+TCK-10938,websites won't load but i'm connected to the network. it's company wide. it happens a couple times a day.,network_vpn,P2,network_vpn:7
+TCK-10939,we have a new hire starting monday who needs an account set up. a few people on my taem need this too.,account_access,P4,account_access:6
+TCK-10940,my vpn is constantly disconnecting every few minutes.,network_vpn,P3,network_vpn:0
+TCK-10941,"Hey team, I'm in the Building B office. Adobe Reader asks for an admin password to update. I unplugged everything and plugged it back in. I haven't heard of anyone else having it. It's pretty annoying. Thanks! Taylor",software_install,P3,software_install:4
+TCK-10942,"i cannot reach the shhared drive, it says network path not found. 3 of us in hr are affected.",network_vpn,P3,network_vpn:4
+TCK-10943,internet is extremely slow today. several people in sales notced it too.,network_vpn,P3,network_vpn:3
+TCK-10944,I need a license for Adobe Acrobat Pro.,software_install,P3,software_install:5
+TCK-10945,"Good morning, This started after the update last night. My password expired and the reset page gives an error. I rebooted twice. The entire office is affected. Thank you Chris R.",account_access,P2,account_access:2
+TCK-10946,The computer wifi card is not showing up in device manager. My coworkers seem fine.,hardware,P3,hardware:11
+TCK-10947,can i get tableau installed for a project.,software_install,P4,software_install:9
+TCK-10948,vpn disconnecting,network_vpn,P3,network_vpn:short4
+TCK-10949,Prints come out with streaks and faded lines. Nobody in the building can use it. It's pretty annoying.,printer,P2,printer:3
+TCK-10950,my email app keeps asking for my password. it's just me as far as i know. this is blocking payroll today.,email,P3,email:0
+TCK-10951,Word freezes every time I try to save. 3 of us in HR are affected.,software_install,P3,software_install:11
+TCK-10952,Helpdesk - This staarted after the update last night. Emails to billing@example.com are bouncing back. I rebooted twice. It's company wide. Thanks! Taylor,email,P2,email:3
+TCK-10953,The screen on my laptop is flickering. The entire office is affected.,hardware,P4,hardware:1
+TCK-10954,double sided printing quit working. i can work around it for now.,printer,P3,printer:8
+TCK-10955,My print jobs are stuck in the queue. Everyone at the Riverside branch has this. We have a client demo in an hour.,printer,P1,printer:1
+TCK-10956,The docking station quit charging my notebook. Several people in sales noticed it too.,hardware,P3,hardware:5
+TCK-10957,Websites wont load but I'm connected to the network. It's just me as far as I know. I can work around it for now.,network_vpn,P3,network_vpn:7
+TCK-10958,I'm not receiving any emails since this morning. It's pretty annoying.,email,P2,email:1
+TCK-10959,"hello, this started after the update last night. the wifi in conference room b keeps on dropping. i already restarted. several people in sales noticed it too. it happens a couple times a day. thx alex (ap)",network_vpn,P3,network_vpn:2
+TCK-10960,mfa not working,account_access,P3,account_access:short4
+TCK-10961,"Hi IT, I'm in the Building B office. The wifi in conference room B keeps on dropping. I unplugged everything and plugged it back in. Thanks! Alex (AP)",network_vpn,P3,network_vpn:2
+TCK-10962,"I found a USB stick in the parknig lot, should I plug it in. My coworkers seem fine. It's slowing me down.",security_incident,P2,security_incident:6
+TCK-10963,monitor not working asap,hardware,P3,hardware:short1
+TCK-10964,dock not working,hardware,P3,hardware:short4
+TCK-10965,"Hello, Not sure if this is the right place to ask. My mouse is not working even with new batteries. I cleared my cache and it didn't help. I haven't heard of anyone else having it. Please fix asap. thx Priya",hardware,P3,hardware:7
+TCK-10966,"hi, it was fine yesterday. i cannot connect to the vpn from home. i tried logging out and back in. the whole accounting team is seeing this. we have a client demo in an hour. thanks in advance. marcus",network_vpn,P2,network_vpn:1
+TCK-10967,vpn down,network_vpn,P3,network_vpn:short0
+TCK-10968,"good morning, i'm in the building b office. my computer won't turn on at all. i tried logging out and back in. it's pretty annoying. appreciate it. j.",hardware,P3,hardware:0
+TCK-10969,"Good morning, I'm working from home today. Emails to billing@example.com are bouncing back. I tried loggng out and back in. My coworkers seem fine. No rush. Appreciate it. Alex (AP)",email,P4,email:3
+TCK-10970,install python pls,software_install,P3,software_install:short1
+TCK-10971,could i get access to the shared finance drive. not urgent.,account_access,P4,account_access:5
+TCK-10972,Internet is really slow today. Several people in sales noticed it too. I can work around it for now.,network_vpn,P2,network_vpn:3
+TCK-10973,Can I get a second display for my desk.,hardware,P4,hardware:9
+TCK-10974,"good morning, it was fine yesterday. can i get tableau installed for a project. thank you sam - marketing",software_install,P4,software_install:9
+TCK-10975,I forgot my password and can't get in. I can woork around it for now.,account_access,P3,account_access:0
+TCK-10976,printer offline,printer,P3,printer:short1
+TCK-10977,"teams wont install, it fails with error 1603. the whole accounting team is seeing this.",software_install,P3,software_install:2
+TCK-10978,mailbox full,email,P3,email:short2
+TCK-10979,I think I left my work PC on the train. It's just me as far as I know. We have a client demo in an hour.,security_incident,P2,security_incident:10
+TCK-10980,I cannot sign in to Outlook since my password reset this morning. My coworkers seem fine. I can work around it for now.,account_access,P3,account_access:12
+TCK-10981,pw reset pls,account_access,P3,account_access:short0
+TCK-10982,The label printer in shipping prints blank labels. All users on the 3rd floor are down. Sometime this week is fine.,printer,P4,printer:9
+TCK-10983,helpdesk - i'm working from home today. requesting access to the shared support mailbox. sometime this week is fine. appreciate it. marcus,email,P4,email:4
+TCK-10984,i can't connect to the vpn from home. i can work around it for now.,network_vpn,P3,network_vpn:1
+TCK-10985,Can you install Python and VS Code for me. Someitme this week is fine.,software_install,P4,software_install:1
+TCK-10986,chrome extensions are blocked and i'd like one for work.,software_install,P3,software_install:10
+TCK-10987,My computer screen went black after installing updates. A few people on my team have the same problem. URGENT.,hardware,P2,hardware:12
+TCK-10988,outlook password prompt urgent,email,P3,email:short4
+TCK-10989,adobe reader asks for an admin password to update. i have a deadine at 3pm.,printer,P3,software_install:4
+TCK-10990,The MFA code isnt coming to my phone anymore. I can work around it for now.,account_access,P3,account_access:3
+TCK-10991,no internet,network_vpn,P3,network_vpn:short2
+TCK-10992,outlook not working,email,P3,email:short1
+TCK-10993,"Hi, I'm in the Building B office. I think I left my work computer on the train. Everyone at the Riverside branch has this. I can't work at all. Thanks! Taylor",security_incident,P1,security_incident:10
+TCK-10994,network slow,network_vpn,P3,network_vpn:short5
+TCK-10995,i'm locked out of my email account after the password change. several people in sales noticed it too. it's pretty annoying.,account_access,P3,account_access:9
+TCK-10996,the machine wifi card is not showing up in device manager. our department can't use it either. it happens a couple times a day.,hardware,P3,hardware:11
+TCK-10997,My mouse is not working even with new batteries. My coworkers seem fine. It's slowing me down.,hardware,P3,hardware:7
+TCK-10998,excel crashing,software_install,P3,software_install:short2
+TCK-10999,laptop wont turn on,hardware,P3,hardware:short0
+TCK-11000,"Hello, I'm working from home today. I'm not receiving any emails since this morning. I already restarted. I haven't heard of anyone else having it. I have a deadline at 3pm. Thanks in advance. Chris R.",email,P3,email:1
