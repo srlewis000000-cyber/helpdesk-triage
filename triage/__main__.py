@@ -23,7 +23,7 @@ def cmd_train(args: argparse.Namespace) -> None:
     print(f"\nSaved model to {path}")
     if args.report:
         args.report.parent.mkdir(parents=True, exist_ok=True)
-        args.report.write_text(format_markdown(metrics) + "\n", encoding="utf-8")
+        args.report.write_text(format_markdown(metrics) + "\n", encoding="utf-8", newline="\n")
         print(f"Wrote metrics table to {args.report}")
 
 
