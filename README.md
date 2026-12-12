@@ -200,7 +200,7 @@ GitHub Actions (`.github/workflows/ci.yml`) runs the tests and a CLI smoke test 
 
 ## Limitations
 
-- **The data is synthetic.** I wrote the phrase banks, so the model learned my way of
+- **The data is synthetic.** It comes from a fixed set of phrase banks, so the model learned one way of
   describing problems. Real tickets are messier: screenshots, forwarded email chains,
   several problems in one ticket, other languages.
 - **Generator and rules were written by the same person.** The 90% priority accuracy is
